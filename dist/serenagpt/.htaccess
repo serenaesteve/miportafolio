@@ -1,0 +1,7 @@
+# Lo que sabe SerenaGPT lo lee chat.php; no se descarga desde fuera
+<Files "conocimiento.json">
+  Require all denied
+</Files>
+<IfModule mod_headers.c>
+  Header set Cache-Control "no-store"
+</IfModule>

@@ -6,7 +6,7 @@
 <meta name="theme-color" content="#FBF2F2" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#140D11" media="(prefers-color-scheme: dark)">
 <meta name="color-scheme" content="light dark">
-<meta name="description" content="Serena Sania Esteve · Full Stack Developer en Valencia. Python, PHP, JavaScript, IA aplicada y más de 70 proyectos.">
+<meta name="description" content="Serena Sania Esteve · Full Stack Developer en Valencia. Python, PHP, JavaScript, IA aplicada y más de 80 proyectos.">
 <title>Serena Sania Esteve</title>
 <link rel="canonical" href="https://serenaesteve.com/">
 <link rel="alternate" hreflang="es" href="https://serenaesteve.com/">
@@ -32,8 +32,8 @@
 <meta property="og:url" content="https://serenaesteve.com/">
 <meta property="og:site_name" content="Serena Sania Esteve">
 <meta property="og:title" content="Serena Sania Esteve · Full Stack Developer">
-<meta property="og:description" content="Desarrolladora Full Stack en Valencia. Python, PHP, JavaScript, IA aplicada y más de 70 proyectos.">
-<meta property="og:image" content="https://serenaesteve.com/assets/og-image.jpg">
+<meta property="og:description" content="Desarrolladora Full Stack en Valencia. Python, PHP, JavaScript, IA aplicada y más de 80 proyectos.">
+<meta property="og:image" content="https://serenaesteve.com/assets/og-image.jpg?v=2">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Ilustración de Serena saludando con su portátil">
@@ -41,8 +41,8 @@
 <meta property="og:locale:alternate" content="en_GB">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Serena Sania Esteve · Full Stack Developer">
-<meta name="twitter:description" content="Desarrolladora Full Stack en Valencia. Python, PHP, JavaScript, IA aplicada y más de 70 proyectos.">
-<meta name="twitter:image" content="https://serenaesteve.com/assets/og-image.jpg">
+<meta name="twitter:description" content="Desarrolladora Full Stack en Valencia. Python, PHP, JavaScript, IA aplicada y más de 80 proyectos.">
+<meta name="twitter:image" content="https://serenaesteve.com/assets/og-image.jpg?v=2">
 
 <!-- Icono de la pestaña y de la pantalla de inicio -->
 <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
@@ -51,7 +51,7 @@
 
 <!-- Datos estructurados para buscadores -->
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Person","name":"Serena Sania Esteve","jobTitle":"Full Stack Developer","url":"https://serenaesteve.com/","image":"https://serenaesteve.com/assets/og-image.jpg","email":"mailto:serenaestevee@gmail.com","address":{"@type":"PostalAddress","addressLocality":"Mislata","addressRegion":"Valencia","addressCountry":"ES"},"sameAs":["https://github.com/serenaesteve","https://www.linkedin.com/in/serena-sania-esteve-00a1aa375/"]}
+{"@context":"https://schema.org","@type":"Person","name":"Serena Sania Esteve","jobTitle":"Full Stack Developer","url":"https://serenaesteve.com/","image":"https://serenaesteve.com/assets/og-image.jpg?v=2","email":"mailto:serenaestevee@gmail.com","address":{"@type":"PostalAddress","addressLocality":"Mislata","addressRegion":"Valencia","addressCountry":"ES"},"sameAs":["https://github.com/serenaesteve","https://www.linkedin.com/in/serena-sania-esteve-00a1aa375/"]}
 </script>
 
 <!-- Tema (claro/oscuro) antes de pintar, para que no haya parpadeo -->
@@ -108,8 +108,11 @@
 html{scroll-behavior:smooth;overflow-x:clip}
 body{font-family:'DM Sans',sans-serif;background:var(--bg);color:var(--ink);overflow-x:hidden;overflow-x:clip;-webkit-font-smoothing:antialiased}
 img{max-width:100%;display:block}
-body{cursor:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='20' height='20' viewBox='0 0 20 20'%3E%3Cpath d='M4 2L16 10L10 11.5L7.5 18L4 2Z' fill='%23E8186D' stroke='%23E8186D' stroke-width='0.5' stroke-linejoin='round'/%3E%3C/svg%3E") 4 2, auto}
-a,button{cursor:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='22' height='22' viewBox='0 0 20 20'%3E%3Cpath d='M4 2L16 10L10 11.5L7.5 18L4 2Z' fill='%23FF2D78' stroke='%23FF2D78' stroke-width='0.5' stroke-linejoin='round'/%3E%3C/svg%3E") 4 2, pointer}
+body{cursor:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='20' height='20' viewBox='0 0 20 20'%3E%3Cpath d='M4 2L16 10L10 11.5L7.5 18L4 2Z' fill='%232A2026' stroke='%23FFFFFF' stroke-width='1.2' stroke-linejoin='round'/%3E%3C/svg%3E") 4 2, auto}
+a,button{cursor:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='22' height='22' viewBox='0 0 20 20'%3E%3Cpath d='M4 2L16 10L10 11.5L7.5 18L4 2Z' fill='%235A4A52' stroke='%23FFFFFF' stroke-width='1.2' stroke-linejoin='round'/%3E%3C/svg%3E") 4 2, pointer}
+/* en oscuro, el cursor claro con borde oscuro */
+html[data-theme="dark"] body{cursor:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='20' height='20' viewBox='0 0 20 20'%3E%3Cpath d='M4 2L16 10L10 11.5L7.5 18L4 2Z' fill='%23EDE4E8' stroke='%231A1216' stroke-width='1.2' stroke-linejoin='round'/%3E%3C/svg%3E") 4 2, auto}
+html[data-theme="dark"] a,html[data-theme="dark"] button{cursor:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='22' height='22' viewBox='0 0 20 20'%3E%3Cpath d='M4 2L16 10L10 11.5L7.5 18L4 2Z' fill='%23FFFFFF' stroke='%231A1216' stroke-width='1.2' stroke-linejoin='round'/%3E%3C/svg%3E") 4 2, pointer}
 a:focus-visible,button:focus-visible{outline:2px solid var(--pink);outline-offset:3px}
 ::selection{background:var(--pink);color:var(--on-accent)}
 
@@ -328,6 +331,25 @@ a.contact-line:hover{background:rgba(255,255,255,.65);transform:translateX(4px)}
 a.contact-line:hover .cl-val{color:var(--pink)}
 .cl-lbl{font-size:0.6rem;letter-spacing:3px;text-transform:uppercase;color:var(--muted)}
 .cl-val{font-size:0.92rem;color:var(--ink);transition:color .2s;text-align:right;overflow-wrap:anywhere}
+.contact-row{display:flex;align-items:center;gap:6px}
+.contact-row .contact-line{flex:1;min-width:0}
+.contact-row:not(:has(.cl-copy))::after{content:'';width:38px;flex:none}   /* mismo hueco que el botón de copiar: los datos quedan alineados */
+.cl-lbl{display:inline-flex;align-items:center;gap:12px;white-space:nowrap}
+.cl-ic{width:17px;height:17px;flex:none;fill:none;stroke:var(--ink-2);stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;transition:transform .45s var(--ease-spring)}
+.cl-ic--lleno{fill:var(--ink-2);stroke:none}
+a.contact-line:hover .cl-ic{transform:scale(1.15) rotate(-6deg)}
+.cl-sale{width:13px;height:13px;margin-left:6px;vertical-align:-1px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;opacity:.45;transition:opacity .2s,transform .3s var(--ease-spring)}
+a.contact-line:hover .cl-sale{opacity:1;transform:translate(2px,-2px)}
+.cl-copy{position:relative;flex:none;width:38px;height:38px;border:0;border-radius:50%;display:grid;place-items:center;cursor:pointer;color:var(--ink-2);background:rgba(255,255,255,.55);box-shadow:inset 0 1px 1px #fff,0 0 0 1px var(--line);transition:transform .35s var(--ease-spring),background .2s}
+.cl-copy:hover{transform:scale(1.08);background:rgba(255,255,255,.85)}
+.cl-copy svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.cl-copy > span{grid-area:1/1;display:grid;transition:opacity .2s,transform .35s var(--ease-spring)}
+.cl-copy-ok{opacity:0;transform:scale(.5)}
+.cl-copy.ok .cl-copy-ic{opacity:0;transform:scale(.5)}
+.cl-copy.ok .cl-copy-ok{opacity:1;transform:none}
+.cl-copy::after{content:attr(data-aviso);position:absolute;bottom:calc(100% + 8px);left:50%;padding:6px 10px;border-radius:999px;white-space:nowrap;font:600 .62rem/1 'DM Sans',sans-serif;letter-spacing:1px;text-transform:uppercase;color:var(--on-accent);background:var(--accent);opacity:0;transform:translate(-50%,4px);pointer-events:none;transition:opacity .2s,transform .3s var(--ease-spring)}
+.cl-copy.ok::after{opacity:1;transform:translate(-50%,0)}
+html[data-theme="dark"] .cl-copy{background:rgba(255,255,255,.06);box-shadow:inset 0 1px 1px rgba(255,255,255,.08),0 0 0 1px rgba(255,255,255,.12)}
 .contact-right{display:flex;flex-direction:column;align-items:flex-end;justify-content:center}
 .big-cta{font-family:'Playfair Display',serif;font-size:clamp(3.5rem,7vw,7.5rem);font-weight:900;font-style:italic;color:rgba(27,18,22,.1);text-align:right;line-height:0.95;margin-bottom:36px;letter-spacing:-2px}
 .big-cta em{font-style:normal;background:linear-gradient(100deg,var(--accent),var(--accent-3));-webkit-background-clip:text;background-clip:text;color:transparent}
@@ -436,7 +458,6 @@ a.contact-line:hover .cl-val{color:var(--pink)}
 .f-social{display:flex;gap:8px}
 .f-social svg{width:18px;height:18px;fill:currentColor}
 .f-bottom{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;padding-top:16px;border-top:1px solid var(--line)}
-.f-made{font-size:.66rem;letter-spacing:1.6px;text-transform:uppercase;color:var(--muted)}
 
 /* Cambio de tema: sin el fundido por defecto (lo hace el círculo) */
 ::view-transition-old(root),::view-transition-new(root){animation:none;mix-blend-mode:normal}
@@ -444,6 +465,62 @@ a.contact-line:hover .cl-val{color:var(--pink)}
 /* SVG que llevaban el rosa escrito en atributos */
 .proj-arrow path{stroke:var(--accent)}
 #serenagpt-btn circle{fill:var(--accent)}
+#serenagpt-btn.is-open{opacity:0;transform:translateY(20px) scale(.9);pointer-events:none}
+.sgpt{position:fixed;z-index:120;right:20px;bottom:20px;top:20px;width:min(430px,calc(100vw - 40px));display:flex;flex-direction:column;border-radius:30px;overflow:hidden;opacity:0;transform:translateY(24px) scale(.97);transform-origin:bottom right;pointer-events:none;transition:opacity .3s ease,transform .45s var(--ease-out)}
+.sgpt.glass{background:linear-gradient(150deg,rgba(255,255,255,.86),rgba(255,248,250,.72))}
+.sgpt.abierto{opacity:1;transform:none;pointer-events:auto}
+.sgpt[hidden]{display:none}
+.sgpt-head{display:flex;align-items:flex-start;gap:14px;padding:22px 22px 16px;border-bottom:1px solid var(--line)}
+.sgpt-head h2{font:400 1.55rem/1 'Playfair Display',serif;font-style:italic;color:var(--ink);margin:0}
+.sgpt-head h2 b{font-style:normal;font-weight:700}
+.sgpt-sub{margin:7px 0 0;font-size:.74rem;color:var(--muted);line-height:1.45}
+.sgpt-cerrar{margin-left:auto;flex:none}
+.sgpt-msgs{flex:1;overflow-y:auto;padding:18px 18px 8px;display:flex;flex-direction:column;gap:12px;scrollbar-width:thin;overscroll-behavior:contain}
+.sgpt-m{max-width:88%;padding:11px 15px;border-radius:20px;font-size:.9rem;line-height:1.55;color:var(--ink);word-wrap:break-word}
+.sgpt-m p{margin:0 0 .5em}.sgpt-m p:last-child,.sgpt-m ul:last-child{margin-bottom:0}
+.sgpt-m ul{margin:.2em 0 .5em;padding-left:1.1em}.sgpt-m li{margin:.15em 0}
+.sgpt-m code{font-family:'DM Mono',monospace;font-size:.82em;background:rgba(var(--accent-rgb),.07);padding:1px 5px;border-radius:6px}
+.sgpt-m--yo{align-self:flex-end;background:linear-gradient(135deg,rgba(var(--accent-2-rgb),.95),rgba(var(--accent-rgb),.92));color:var(--on-accent);border-bottom-right-radius:6px}
+.sgpt-m--ia{align-self:flex-start;background:rgba(255,255,255,.75);box-shadow:inset 0 1px 1px #fff,0 0 0 1px var(--line);border-bottom-left-radius:6px}
+.sgpt-m--error{color:#A3263F}
+.sgpt-espera{display:inline-flex;align-items:center;gap:9px;color:var(--muted);font-size:.84rem}
+.sgpt-puntos{display:inline-flex;gap:4px}.sgpt-puntos i{width:6px;height:6px;border-radius:50%;background:var(--accent-3);animation:sgptPunto 1.2s infinite ease-in-out}
+.sgpt-puntos i:nth-child(2){animation-delay:.15s}.sgpt-puntos i:nth-child(3){animation-delay:.3s}
+@keyframes sgptPunto{0%,80%,100%{transform:translateY(0);opacity:.4}40%{transform:translateY(-4px);opacity:1}}
+.sgpt-hola{display:flex;flex-direction:column;gap:12px}
+.sgpt-sug{display:flex;flex-wrap:wrap;gap:8px}
+.sgpt-sug button{border:0;cursor:pointer;padding:9px 14px;border-radius:999px;font:500 .78rem/1.2 'DM Sans',sans-serif;color:var(--ink-2);background:rgba(255,255,255,.7);box-shadow:inset 0 1px 1px #fff,0 0 0 1px var(--line);transition:transform .3s var(--ease-spring),box-shadow .2s}
+.sgpt-sug button:hover{transform:translateY(-2px);box-shadow:inset 0 1px 1px #fff,0 0 0 1px rgba(var(--accent-rgb),.35)}
+.sgpt-cards{display:flex;flex-direction:column;gap:8px;align-self:stretch}
+.sgpt-card{display:flex;gap:12px;align-items:center;padding:9px;border-radius:18px;text-decoration:none;color:var(--ink);background:rgba(255,255,255,.62);box-shadow:inset 0 1px 1px #fff,0 0 0 1px var(--line);transition:transform .3s var(--ease-spring),box-shadow .2s}
+.sgpt-card:hover{transform:translateY(-2px);box-shadow:inset 0 1px 1px #fff,0 0 0 1px rgba(var(--accent-rgb),.3),0 10px 24px rgba(42,32,38,.1)}
+.sgpt-card img,.sgpt-card .sgpt-ph{width:72px;height:45px;flex:none;border-radius:10px;object-fit:cover;object-position:top;background:rgba(var(--accent-rgb),.06)}
+.sgpt-card .sgpt-ph{display:grid;place-items:center;font:500 .6rem/1 'DM Mono',monospace;color:var(--muted)}
+.sgpt-card b{display:block;font:700 .9rem/1.25 'Playfair Display',serif}
+.sgpt-card small{display:block;margin-top:5px}
+.sgpt-form{display:flex;align-items:flex-end;gap:10px;margin:8px 14px 0;padding:8px 8px 8px 16px;border-radius:24px;background:rgba(255,255,255,.8);box-shadow:inset 0 1px 1px #fff,0 0 0 1px var(--line)}
+.sgpt-form:focus-within{box-shadow:inset 0 1px 1px #fff,0 0 0 2px rgba(var(--accent-rgb),.55)}
+.sgpt-form textarea{flex:1;border:0;outline:0;resize:none;background:none;font:400 .92rem/1.5 'DM Sans',sans-serif;color:var(--ink);max-height:120px;padding:7px 0}
+.sgpt-form textarea::placeholder{color:var(--muted)}
+.sgpt-enviar{flex:none;width:40px;height:40px;border:0;border-radius:50%;display:grid;place-items:center;cursor:pointer;color:var(--on-accent);background:linear-gradient(135deg,rgba(var(--accent-2-rgb),.95),rgba(var(--accent-rgb),.92));transition:transform .3s var(--ease-spring),opacity .2s}
+.sgpt-enviar:hover{transform:scale(1.07)}.sgpt-enviar:disabled{opacity:.35;cursor:default;transform:none}
+.sgpt-enviar svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.pask{display:inline-flex;align-items:center;gap:5px;padding:4px 10px;border-radius:999px;font:600 .58rem/1 'DM Sans',sans-serif;letter-spacing:1.2px;text-transform:uppercase;color:var(--ink-2);background:rgba(255,255,255,.55);box-shadow:inset 0 0 0 1px var(--line);cursor:pointer;transition:opacity .25s,transform .3s var(--ease-spring),box-shadow .2s}
+.pask svg{width:11px;height:11px;fill:currentColor}
+.pask:hover,.pask:focus-visible{transform:translateY(-1px);box-shadow:inset 0 0 0 1px rgba(var(--accent-rgb),.45);color:var(--ink)}
+@media (hover:hover) and (pointer:fine){.pask{opacity:0}.proj-row:hover .pask,.pask:focus-visible{opacity:1}}
+html[data-theme="dark"] .pask{background:rgba(255,255,255,.06)}
+.sgpt-contacto{display:flex;flex-wrap:wrap;gap:8px}
+.sgpt-contacto a{display:inline-flex;align-items:center;gap:7px;padding:9px 14px;border-radius:999px;text-decoration:none;font:500 .78rem/1.2 'DM Sans',sans-serif;color:var(--ink-2);background:rgba(255,255,255,.7);box-shadow:inset 0 1px 1px #fff,0 0 0 1px var(--line);transition:transform .3s var(--ease-spring)}
+.sgpt-contacto a:first-child{color:var(--on-accent);background:linear-gradient(135deg,rgba(var(--accent-2-rgb),.95),rgba(var(--accent-rgb),.92));box-shadow:none}
+.sgpt-contacto a:hover{transform:translateY(-2px)}
+html[data-theme="dark"] .sgpt-contacto a:not(:first-child){background:rgba(255,255,255,.06);box-shadow:inset 0 0 0 1px rgba(255,255,255,.12)}
+.sgpt-nota{margin:0;padding:9px 18px 14px;text-align:center;font-size:.66rem;letter-spacing:.3px;color:var(--muted)}
+html[data-theme="dark"] .sgpt.glass{background:linear-gradient(150deg,rgba(48,32,42,.94),rgba(30,20,27,.9))}
+html[data-theme="dark"] .sgpt-m--ia,html[data-theme="dark"] .sgpt-sug button,html[data-theme="dark"] .sgpt-card,html[data-theme="dark"] .sgpt-form{background:rgba(255,255,255,.06);box-shadow:inset 0 1px 1px rgba(255,255,255,.08),0 0 0 1px rgba(255,255,255,.1)}
+html[data-theme="dark"] .sgpt-m--error{color:#FF9DB0}
+@media (max-width:560px){.sgpt{inset:0;width:auto;border-radius:0}.sgpt.glass{background:linear-gradient(150deg,rgba(255,255,255,.96),rgba(255,246,249,.94))}html[data-theme="dark"] .sgpt.glass{background:linear-gradient(150deg,rgba(40,27,35,.98),rgba(26,18,23,.97))}.sgpt-head{padding-top:calc(18px + env(safe-area-inset-top))}.sgpt-nota{padding-bottom:calc(12px + env(safe-area-inset-bottom))}.sgpt-form textarea{font-size:16px}}
+@media (prefers-reduced-motion:reduce){.sgpt{transition:opacity .2s}.sgpt-puntos i{animation:none}}
 #serenagpt-btn path{fill:var(--on-accent)}
 
 /* ---------- Botones de idioma y tema (en el menú) ---------- */
@@ -462,6 +539,21 @@ html[data-theme="dark"] .nav-btn .i-moon{display:none}
 .proj-filter[aria-pressed="true"]{color:var(--on-accent);background:linear-gradient(135deg,rgba(var(--accent-2-rgb),.95),rgba(var(--accent-rgb),.9));box-shadow:inset 0 1px 1px rgba(255,255,255,.7),inset 0 -2px 5px rgba(var(--accent-deep-rgb),.3),0 8px 20px rgba(var(--accent-rgb),.3)}
 .proj-filter[aria-pressed="true"] .n{color:var(--on-accent)}
 .proj-empty{padding:40px 20px;text-align:center;color:var(--muted)}
+.proj-search{display:flex;align-items:center;gap:10px;max-width:360px;margin:0 0 16px;padding:0 18px;height:46px;border-radius:999px;cursor:text}
+.proj-search svg{width:18px;height:18px;flex:none;fill:none;stroke:var(--muted);stroke-width:2;stroke-linecap:round}
+.proj-search input{flex:1;min-width:0;border:0;background:none;outline:0;font:400 .9rem/1 'DM Sans',sans-serif;color:var(--ink)}
+.proj-search input::placeholder{color:var(--muted)}
+.proj-search input::-webkit-search-cancel-button{cursor:pointer}
+.proj-search:focus-within{box-shadow:0 0 0 2px var(--pink)}
+.plive{display:inline-flex;align-items:center;gap:6px;padding:4px 10px;border-radius:999px;font:600 .58rem/1 'DM Sans',sans-serif;letter-spacing:1.4px;text-transform:uppercase;color:var(--on-accent);background:var(--pink)}
+.plive i{width:6px;height:6px;border-radius:50%;background:#2BC46B;box-shadow:0 0 0 2px rgba(43,196,107,.25)}
+.plive--code{color:var(--muted);background:none;box-shadow:inset 0 0 0 1px var(--line)}
+.proj-preview{position:fixed;left:0;top:0;z-index:60;width:320px;aspect-ratio:16/10;border-radius:18px;overflow:hidden;pointer-events:none;opacity:0;transform:scale(.92);transition:opacity .25s ease,transform .35s cubic-bezier(.2,.8,.2,1);box-shadow:0 0 0 1px rgba(255,255,255,.7),0 24px 60px rgba(42,32,38,.28);background:var(--bg)}
+.proj-preview.on{opacity:1;transform:none}
+.proj-preview img{display:block;width:100%;height:100%;object-fit:cover;object-position:top}
+html[data-theme="dark"] .proj-preview{box-shadow:0 0 0 1px rgba(255,255,255,.14),0 24px 60px rgba(0,0,0,.55)}
+@media (prefers-reduced-motion:reduce){.proj-preview{transition:opacity .2s}}
+@media (pointer:coarse){.proj-search input{font-size:16px}}
 
 /* ---------- Aparición suave ---------- */
 .reveal{opacity:0;transform:translateY(24px) scale(.98);transition:opacity .7s var(--ease-out),transform .7s var(--ease-out)}
@@ -529,7 +621,12 @@ html[data-perfil="bajo"] .aurora i{animation:none}
 @media(max-width:480px){
   .skills-grid{grid-template-columns:1fr}
   .hero-name .line1,.hero-name .line3{letter-spacing:-2px}
-  #serenagpt-btn{bottom:14px;right:14px;padding:12px 18px}
+  /* contacto: etiqueta arriba y dato debajo, para que el correo quepa junto al botón de copiar */
+  .contact-line{flex-direction:column;align-items:flex-start;gap:7px}
+  .cl-val{text-align:left}
+  /* en móvil solo el icono: con el texto tapaba lo que había debajo */
+  #serenagpt-btn{bottom:14px;right:14px;width:54px;height:54px;padding:0;justify-content:center;border-radius:50%}
+  #serenagpt-btn .gpt-txt{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
   .edu-panel{padding:26px 22px 18px}
 }
 @media (prefers-reduced-motion: reduce){
@@ -566,6 +663,7 @@ html[data-theme="dark"] .glass{
 html[data-theme="dark"] .glass::after{background:linear-gradient(145deg,rgba(255,255,255,.35),rgba(255,255,255,.05) 35%,rgba(255,255,255,0) 55%,rgba(255,255,255,.18))}
 html[data-theme="dark"] .glass::before{background:radial-gradient(circle at var(--mx,30%) var(--my,0%),rgba(255,255,255,.14),rgba(255,255,255,0) 55%)}
 html[data-theme="dark"] .nav-pill,html[data-theme="dark"] .lg-btn.glass,html[data-theme="dark"] .pg-btn.glass{background:linear-gradient(135deg,rgba(255,255,255,.09),rgba(255,255,255,.02))}
+html[data-theme="dark"] .proj-filter[aria-pressed="true"],html[data-theme="dark"] .pg-btn.glass.active{color:var(--on-accent);background:linear-gradient(135deg,rgba(var(--accent-2-rgb),.95),rgba(var(--accent-rgb),.9))}
 html[data-theme="dark"] .hero-glow{background:radial-gradient(circle,rgba(var(--accent-rgb),.32) 0%,rgba(160,22,79,.16) 40%,rgba(0,0,0,0) 70%)}
 html[data-theme="dark"] .hero-bottom-text,html[data-theme="dark"] .hero-scroll-hint{color:rgba(255,255,255,.35)}
 html[data-theme="dark"] .scroll-track{background:rgba(255,255,255,.14)}
@@ -646,8 +744,8 @@ html[data-theme="dark"] .code-term{background:linear-gradient(180deg,rgba(255,25
       <a href="#contacto" class="lg-btn glass">Contacto</a>
     </div>
     <div class="hero-stats">
-      <span class="lg-chip glass"><b>72</b> proyectos</span>
-      <span class="lg-chip glass"><b>14</b> tecnologías</span>
+      <span class="lg-chip glass"><b>85</b> proyectos</span>
+      <span class="lg-chip glass"><b>18</b> tecnologías</span>
       <span class="lg-chip glass"><b>DAM</b> · Valencia</span>
     </div>
     <div class="hero-scroll-hint">
@@ -708,15 +806,17 @@ html[data-theme="dark"] .code-term{background:linear-gradient(180deg,rgba(255,25
       <div class="code-bar">
         <span class="code-dots" aria-hidden="true"><i></i><i></i><i></i></span>
         <span class="code-tab"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.25.18l.9.2.73.26.59.3.45.32.34.34.25.34.16.33.1.3.04.26.02.2-.01.13V8.5l-.05.63-.13.55-.21.46-.26.38-.3.31-.33.25-.35.19-.35.14-.33.1-.3.07-.26.04-.21.02H8.77l-.69.05-.59.14-.5.22-.41.27-.33.32-.27.35-.2.36-.15.37-.1.35-.07.32-.04.27-.02.21v3.06H3.17l-.21-.03-.28-.07-.32-.12-.35-.18-.36-.26-.36-.36-.35-.46-.32-.59-.28-.73-.21-.88-.14-1.05-.05-1.23.06-1.22.16-1.04.24-.87.32-.71.36-.57.4-.44.42-.33.42-.24.4-.16.36-.1.32-.05.24-.01h.16l.06.01h8.16v-.83H6.18l-.01-2.75-.02-.37.05-.34.11-.31.17-.28.25-.26.31-.23.38-.2.44-.18.51-.15.58-.12.64-.1.71-.06.77-.04.84-.02 1.27.05zm-6.3 1.98l-.23.33-.08.41.08.41.23.34.33.22.41.09.41-.09.33-.22.23-.34.08-.41-.08-.41-.23-.33-.33-.22-.41-.09-.41.09zm13.09 3.95l.28.06.32.12.35.18.36.27.36.35.35.47.32.59.28.73.21.88.14 1.04.05 1.23-.06 1.23-.16 1.04-.24.86-.32.71-.36.57-.4.45-.42.33-.42.24-.4.16-.36.09-.32.05-.24.02-.16-.01h-8.22v.82h5.84l.01 2.76.02.36-.05.34-.11.31-.17.29-.25.25-.31.24-.38.2-.44.17-.51.15-.58.13-.64.09-.71.07-.77.04-.84.01-1.27-.04-1.07-.14-.9-.2-.73-.25-.59-.3-.45-.33-.34-.34-.25-.34-.16-.33-.1-.3-.04-.25-.02-.2.01-.13v-5.34l.05-.64.13-.54.21-.46.26-.38.3-.32.33-.24.35-.2.35-.14.33-.1.3-.06.26-.04.21-.02.13-.01h5.84l.69-.05.59-.14.5-.21.41-.28.33-.32.27-.35.2-.36.15-.36.1-.35.07-.32.04-.28.02-.21V6.07h2.09l.14.01zm-6.47 14.25l-.23.33-.08.41.08.41.23.33.33.23.41.08.41-.08.33-.23.23-.33.08-.41-.08-.41-.23-.33-.33-.23-.41-.08-.41.08z"/></svg>stack.py</span>
-        <span class="code-who">serena@portafolio</span>
+        <span class="code-who">serenaestevee@gmail.com</span>
       </div>
       <pre class="code" aria-label="Código Python con las tecnologías que uso"><code>
           <div class="ln"><span class="t-com"># stack.py · lo que uso para construir cosas ✨</span></div>
           <div class="ln">&#8203;</div>
           <div class="ln"><span class="t-var">serena</span> <span class="t-op">=</span> <span class="t-p">{</span></div>
-          <div class="ln">    <span class="t-key">"frontend"</span><span class="t-p">:</span> <span class="t-p">[</span><span class="t-str" style="--brand:#E34F26">"HTML5 / CSS3"</span><span class="t-p">, </span><span class="t-str" style="--brand:#E8B90E">"JavaScript"</span><span class="t-p">, </span><span class="t-str" style="--brand:#06B6D4">"Tailwind CSS"</span><span class="t-p">, </span><span class="t-str" style="--brand:#A86454">"Pug"</span><span class="t-p">]</span><span class="t-p">,</span></div>
+          <div class="ln">    <span class="t-key">"frontend"</span><span class="t-p">:</span> <span class="t-p">[</span><span class="t-str" style="--brand:#E34F26">"HTML5 / CSS3"</span><span class="t-p">, </span><span class="t-str" style="--brand:#E8B90E">"JavaScript"</span><span class="t-p">, </span><span class="t-str" style="--brand:#06B6D4">"Tailwind CSS"</span><span class="t-p">, </span><span class="t-str" style="--brand:#A86454">"Pug"</span><span class="t-p">, </span><span class="t-str" style="--brand:#1B1216">"Three.js"</span><span class="t-p">]</span><span class="t-p">,</span></div>
           <div class="ln">    <span class="t-key">"backend"</span><span class="t-p">:</span>  <span class="t-p">[</span><span class="t-str" style="--brand:#3776AB">"Python"</span><span class="t-p">, </span><span class="t-str" style="--brand:#777BB4">"PHP"</span><span class="t-p">, </span><span class="t-str" style="--brand:#5C6BC0">"C"</span><span class="t-p">, </span><span class="t-str" style="--brand:#00599C">"C++"</span><span class="t-p">, </span><span class="t-str" style="--brand:#1B1216">"Flask"</span><span class="t-p">]</span><span class="t-p">,</span></div>
-          <div class="ln">    <span class="t-key">"data"</span><span class="t-p">:</span>     <span class="t-p">[</span><span class="t-str" style="--brand:#003B57">"SQL / SQLite"</span><span class="t-p">, </span><span class="t-str" style="--brand:#47A248">"MongoDB"</span><span class="t-p">]</span><span class="t-p">,</span></div>
+          <div class="ln">    <span class="t-key">"realtime"</span><span class="t-p">:</span> <span class="t-p">[</span><span class="t-str" style="--brand:#4B5563">"Sockets"</span><span class="t-p">, </span><span class="t-str" style="--brand:#2F6FDE">"WebRTC"</span><span class="t-p">]</span><span class="t-p">,</span></div>
+          <div class="ln">    <span class="t-com"># SBD: mi propio motor de bases de datos</span></div>
+          <div class="ln">    <span class="t-key">"data"</span><span class="t-p">:</span>     <span class="t-p">[</span><span class="t-str" style="--brand:#2A2026">"SBD"</span><span class="t-p">, </span><span class="t-str" style="--brand:#003B57">"SQL / SQLite"</span><span class="t-p">, </span><span class="t-str" style="--brand:#47A248">"MongoDB"</span><span class="t-p">]</span><span class="t-p">,</span></div>
           <div class="ln">    <span class="t-key">"ai"</span><span class="t-p">:</span>       <span class="t-p">[</span><span class="t-str" style="--brand:#1B1216">"Ollama"</span><span class="t-p">, </span><span class="t-str" style="--brand:#7B4FD6">"Web Scraping"</span><span class="t-p">]</span><span class="t-p">,</span></div>
           <div class="ln">    <span class="t-key">"marketing"</span><span class="t-p">:</span><span class="t-p">[</span><span class="t-str" style="--brand:#E8186D">"SEO / SEM"</span><span class="t-p">]</span><span class="t-p">,</span></div>
           <div class="ln"><span class="t-p">}</span></div>
@@ -725,7 +825,7 @@ html[data-theme="dark"] .code-term{background:linear-gradient(180deg,rgba(255,25
       </code></pre>
       <div class="code-term" aria-live="polite">
         <div class="term-cmd"><span class="term-pr">$</span> python stack.py</div>
-        <div class="term-out"><span class="term-n">14</span> <span class="term-txt">tecnologías y aprendiendo más 🚀</span></div>
+        <div class="term-out"><span class="term-n">18</span> <span class="term-txt">tecnologías y aprendiendo más 🚀</span></div>
       </div>
     </div>
   </div>
@@ -737,637 +837,153 @@ html[data-theme="dark"] .code-term{background:linear-gradient(180deg,rgba(255,25
       <div class="section-eyebrow">Proyectos</div>
       <h2 class="section-title">Lo que he<br><em>construido</em></h2>
     </div>
-    <p class="proj-count"><span>72</span> proyectos en total</p>
+    <p class="proj-count"><span>85</span> proyectos en total</p>
+    <label class="proj-search glass">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.6-3.6"/></svg>
+      <input type="search" id="proj-q" placeholder="Buscar proyecto, tecnología…" aria-label="Buscar proyectos" autocomplete="off" spellcheck="false">
+    </label>
     <div class="proj-filters" id="proj-filters" role="group" aria-label="Filtrar proyectos"></div>
     <div class="proj-panel glass">
       <div class="proj-list">
+      <!-- Orden: lo último publicado primero. Un proyecto nuevo va arriba; build.py renumera la lista (el primero es el 01). -->
       <div class="proj-page active" id="page-1">
-        <a class="proj-row" href="https://serenaesteve.github.io/thais/" target="_blank" rel="noopener">
+        <a class="proj-row" href="https://soffice.serenaesteve.com/" target="_blank" rel="noopener">
           <div class="proj-num">01</div>
           <div class="proj-body">
-            <div class="proj-name">Thais Esteve · Fotografía</div>
-            <div class="proj-desc">Web para fotógrafa profesional de familia y naturaleza. Galerías, redes sociales y formulario de contacto.</div>
-            <div class="proj-tags2"><span class="ptag">HTML</span><span class="ptag">CSS</span><span class="ptag">JS</span></div>
+            <div class="proj-name">soffice · Ofimática</div>
+            <div class="proj-desc">Paquete de ofimática para la web hecho desde cero: shoja, una hoja de cálculo con unas 140 fórmulas en español, y stexto, un procesador de textos. Abren y guardan archivos .xlsx y .docx sin librerías externas.</div>
+            <div class="proj-tags2"><span class="ptag">JavaScript</span><span class="ptag">Python</span><span class="ptag">Datos</span></div>
           </div>
           <div class="proj-arrow" aria-hidden="true"><svg width="24" height="16" viewBox="0 0 24 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M0 8H22M22 8L15 1M22 8L15 15" stroke="#E8186D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
         </a>
-        <a class="proj-row" href="https://github.com/serenaesteve/netflixthais" target="_blank" rel="noopener">
+        <a class="proj-row" href="https://sforms.serenaesteve.com/" target="_blank" rel="noopener">
           <div class="proj-num">02</div>
           <div class="proj-body">
-            <div class="proj-name">Netflix Thais</div>
-            <div class="proj-desc">Galería de fotos estilo Netflix para la fotógrafa Thais Esteve. Navegación por secciones con thumbnails y visor.</div>
-            <div class="proj-tags2"><span class="ptag">PHP</span><span class="ptag">JSON</span></div>
+            <div class="proj-name">sforms · Formularios</div>
+            <div class="proj-desc">Crea formularios y encuestas al estilo de Google Forms, comparte el enlace y mira las respuestas con sus gráficas o descárgalas en CSV. Quien responde no necesita cuenta. Los datos se guardan en SBD.</div>
+            <div class="proj-tags2"><span class="ptag">Python</span><span class="ptag">JavaScript</span><span class="ptag">Datos</span></div>
           </div>
           <div class="proj-arrow" aria-hidden="true"><svg width="24" height="16" viewBox="0 0 24 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M0 8H22M22 8L15 1M22 8L15 15" stroke="#E8186D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
         </a>
-        <a class="proj-row" href="https://github.com/serenaesteve/Web-portafolios" target="_blank" rel="noopener">
+        <a class="proj-row" href="https://scloud.serenaesteve.com/" target="_blank" rel="noopener">
           <div class="proj-num">03</div>
           <div class="proj-body">
-            <div class="proj-name">Web Portafolios</div>
-            <div class="proj-desc">Aplicación web con Flask y SQLite para gestionar y mostrar portafolios profesionales. Backend completo en Python.</div>
-            <div class="proj-tags2"><span class="ptag">Python</span><span class="ptag">Flask</span><span class="ptag">SQLite</span><span class="ptag">HTML/CSS</span></div>
+            <div class="proj-name">scloud · Nube de archivos</div>
+            <div class="proj-desc">Nube privada para guardar, compartir y sincronizar archivos: subidas en paralelo con progreso, carpetas, enlaces con contraseña y caducidad, y un cliente de escritorio por sockets que sincroniza carpetas del ordenador.</div>
+            <div class="proj-tags2"><span class="ptag">Python</span><span class="ptag">Flask</span><span class="ptag">Sockets</span></div>
           </div>
           <div class="proj-arrow" aria-hidden="true"><svg width="24" height="16" viewBox="0 0 24 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M0 8H22M22 8L15 1M22 8L15 15" stroke="#E8186D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
         </a>
-        <a class="proj-row" href="https://github.com/serenaesteve/crmserena" target="_blank" rel="noopener">
+        <a class="proj-row" href="https://gestorpacientes.serenaesteve.com/" target="_blank" rel="noopener">
           <div class="proj-num">04</div>
           <div class="proj-body">
-            <div class="proj-name">CRM Serena</div>
-            <div class="proj-desc">Sistema de gestión de relaciones con clientes. Seguimiento, documentación y gestión completa.</div>
-            <div class="proj-tags2"><span class="ptag">Python</span><span class="ptag">SQL</span></div>
+            <div class="proj-name">Volante · Gestor de pacientes</div>
+            <div class="proj-desc">Gestión de una consulta médica: pacientes, médicos, horarios, citas y recordatorios automáticos, con lista de espera, sala de espera e informe del mes. Los datos se guardan en SBD.</div>
+            <div class="proj-tags2"><span class="ptag">Python</span><span class="ptag">JavaScript</span><span class="ptag">Datos</span></div>
           </div>
           <div class="proj-arrow" aria-hidden="true"><svg width="24" height="16" viewBox="0 0 24 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M0 8H22M22 8L15 1M22 8L15 15" stroke="#E8186D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
         </a>
-        <a class="proj-row" href="https://github.com/serenaesteve/correoimap" target="_blank" rel="noopener">
+        <a class="proj-row" href="https://interiordesign.serenaesteve.com/" target="_blank" rel="noopener">
           <div class="proj-num">05</div>
           <div class="proj-body">
-            <div class="proj-name">Correo IMAP</div>
-            <div class="proj-desc">Cliente de correo electrónico con protocolo IMAP para leer y gestionar emails desde Python.</div>
-            <div class="proj-tags2"><span class="ptag">Python</span><span class="ptag">IMAP</span></div>
+            <div class="proj-name">Interior Design · Viviendas en 3D</div>
+            <div class="proj-desc">Diseña tu casa en 3D como una maqueta: dibuja las estancias, abre puertas y ventanas, coloca muebles a medida, pinta las paredes y mira cómo entra el sol a cada hora. Con cuentas guardadas en SBD.</div>
+            <div class="proj-tags2"><span class="ptag">JavaScript</span><span class="ptag">Three.js</span><span class="ptag">3D</span><span class="ptag">Python</span></div>
           </div>
           <div class="proj-arrow" aria-hidden="true"><svg width="24" height="16" viewBox="0 0 24 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M0 8H22M22 8L15 1M22 8L15 15" stroke="#E8186D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
         </a>
-        <a class="proj-row" href="https://github.com/serenaesteve/correothais" target="_blank" rel="noopener">
+        <a class="proj-row" href="https://shabit.serenaesteve.com/" target="_blank" rel="noopener">
           <div class="proj-num">06</div>
           <div class="proj-body">
-            <div class="proj-name">Correo Thais</div>
-            <div class="proj-desc">Sistema de envío de correos automatizado para la fotógrafa Thais Esteve.</div>
-            <div class="proj-tags2"><span class="ptag">Python</span></div>
+            <div class="proj-name">shabit · Rutina de hábitos</div>
+            <div class="proj-desc">App instalable para iPhone y Android que ordena tus hábitos por mañana, tarde y noche: se marcan con un toque, con rachas, temporizador, contador, recordatorios push y logros.</div>
+            <div class="proj-tags2"><span class="ptag">JavaScript</span><span class="ptag">PWA</span><span class="ptag">Python</span><span class="ptag">Web Push</span></div>
           </div>
           <div class="proj-arrow" aria-hidden="true"><svg width="24" height="16" viewBox="0 0 24 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M0 8H22M22 8L15 1M22 8L15 15" stroke="#E8186D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
         </a>
-        <a class="proj-row" href="https://github.com/serenaesteve/descargar-im-genes-de-internet" target="_blank" rel="noopener">
+        <a class="proj-row" href="https://schat.serenaesteve.com/" target="_blank" rel="noopener">
           <div class="proj-num">07</div>
           <div class="proj-body">
-            <div class="proj-name">Descargar Imágenes de Internet</div>
-            <div class="proj-desc">Herramienta para descargar imágenes automáticamente desde páginas web.</div>
-            <div class="proj-tags2"><span class="ptag">Python</span></div>
+            <div class="proj-name">schat · Mensajería cifrada</div>
+            <div class="proj-desc">Mensajería tipo WhatsApp con cifrado de extremo a extremo: entras con tu número de móvil y tienes chats, grupos, fotos, notas de voz, llamadas y videollamadas. Servidor en Python hecho a mano con sockets, hilos y procesos.</div>
+            <div class="proj-tags2"><span class="ptag">Python</span><span class="ptag">Sockets</span><span class="ptag">WebRTC</span><span class="ptag">PWA</span></div>
           </div>
           <div class="proj-arrow" aria-hidden="true"><svg width="24" height="16" viewBox="0 0 24 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M0 8H22M22 8L15 1M22 8L15 15" stroke="#E8186D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
         </a>
-        <a class="proj-row" href="https://github.com/serenaesteve/descargar-im-genes-con-IA" target="_blank" rel="noopener">
+        <a class="proj-row" href="https://cobertura.serenaesteve.com/" target="_blank" rel="noopener">
           <div class="proj-num">08</div>
           <div class="proj-body">
-            <div class="proj-name">Descargar Imágenes con IA</div>
-            <div class="proj-desc">Generación y descarga de imágenes usando inteligencia artificial.</div>
-            <div class="proj-tags2"><span class="ptag">Python</span><span class="ptag">IA</span></div>
+            <div class="proj-name">Cobertura · Señal WiFi en paralelo</div>
+            <div class="proj-desc">Dibujas el plano de tu casa y calcula dónde poner el router WiFi y un repetidor, repartiendo el trabajo entre varios procesos. La web muestra una ejecución real grabada.</div>
+            <div class="proj-tags2"><span class="ptag">Python</span><span class="ptag">Multiproceso</span><span class="ptag">Linux</span></div>
           </div>
           <div class="proj-arrow" aria-hidden="true"><svg width="24" height="16" viewBox="0 0 24 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M0 8H22M22 8L15 1M22 8L15 15" stroke="#E8186D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
         </a>
-        <a class="proj-row" href="https://github.com/serenaesteve/ollamacurriculum" target="_blank" rel="noopener">
+        <a class="proj-row" href="https://tornillos3d.serenaesteve.com/" target="_blank" rel="noopener">
           <div class="proj-num">09</div>
           <div class="proj-body">
-            <div class="proj-name">Ollama Currículum</div>
-            <div class="proj-desc">Aplicación que usa IA local (Ollama) para analizar y mejorar currículums automáticamente.</div>
-            <div class="proj-tags2"><span class="ptag">Python</span><span class="ptag">Ollama</span><span class="ptag">IA</span></div>
+            <div class="proj-name">Despiece · Puzle 3D de tornillos</div>
+            <div class="proj-desc">Juego móvil en 3D en el que desatornillas 45 juguetes cada vez más difíciles, hecho sobre Telón, un framework móvil propio. Se instala como app y funciona sin conexión.</div>
+            <div class="proj-tags2"><span class="ptag">JavaScript</span><span class="ptag">Three.js</span><span class="ptag">HTML/CSS</span><span class="ptag">PWA</span></div>
           </div>
           <div class="proj-arrow" aria-hidden="true"><svg width="24" height="16" viewBox="0 0 24 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M0 8H22M22 8L15 1M22 8L15 15" stroke="#E8186D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
         </a>
-        <a class="proj-row" href="https://github.com/serenaesteve/webadopciones" target="_blank" rel="noopener">
+        <a class="proj-row" href="https://sbd.serenaesteve.com/" target="_blank" rel="noopener">
           <div class="proj-num">10</div>
           <div class="proj-body">
-            <div class="proj-name">Web Adopciones</div>
-            <div class="proj-desc">Plataforma web para gestión de adopciones de mascotas con panel de administración.</div>
-            <div class="proj-tags2"><span class="ptag">HTML</span><span class="ptag">CSS</span><span class="ptag">JS</span></div>
+            <div class="proj-name">SBD · Motor de bases de datos propio</div>
+            <div class="proj-desc">Motor de bases de datos escrito desde cero en Python con su propio lenguaje de consultas en español, sin SQL: varias bases, consola, panel web y API para Python, JavaScript y PHP.</div>
+            <div class="proj-tags2"><span class="ptag">Python</span><span class="ptag">Datos</span><span class="ptag">API</span></div>
           </div>
           <div class="proj-arrow" aria-hidden="true"><svg width="24" height="16" viewBox="0 0 24 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M0 8H22M22 8L15 1M22 8L15 15" stroke="#E8186D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
         </a>
-      </div>
-      <div class="proj-page" id="page-2">
-        <a class="proj-row" href="https://github.com/serenaesteve/iaparadietetica" target="_blank" rel="noopener">
+        <a class="proj-row" href="https://inventario.serenaesteve.com/" target="_blank" rel="noopener">
           <div class="proj-num">11</div>
           <div class="proj-body">
-            <div class="proj-name">IA para Dietética</div>
-            <div class="proj-desc">Aplicación de inteligencia artificial aplicada al ámbito de la nutrición y dietética.</div>
-            <div class="proj-tags2"><span class="ptag">Python</span><span class="ptag">IA</span></div>
+            <div class="proj-name">Gestor de Inventario</div>
+            <div class="proj-desc">Registro de productos, entradas, salidas y existencias con usuarios por rol. Los datos van en SBD, mi propio motor de bases de datos, e incluye un recorrido 3D por el almacén con Three.js.</div>
+            <div class="proj-tags2"><span class="ptag">Python</span><span class="ptag">SBD</span><span class="ptag">JavaScript</span><span class="ptag">Three.js</span></div>
           </div>
           <div class="proj-arrow" aria-hidden="true"><svg width="24" height="16" viewBox="0 0 24 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M0 8H22M22 8L15 1M22 8L15 15" stroke="#E8186D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
         </a>
-        <a class="proj-row" href="https://github.com/serenaesteve/iainicial" target="_blank" rel="noopener">
+        <a class="proj-row" href="https://serenia.serenaesteve.com/" target="_blank" rel="noopener">
           <div class="proj-num">12</div>
           <div class="proj-body">
-            <div class="proj-name">IA Inicial</div>
-            <div class="proj-desc">Proyecto de iniciación a la inteligencia artificial con modelos y ejemplos básicos.</div>
-            <div class="proj-tags2"><span class="ptag">Python</span><span class="ptag">IA</span></div>
+            <div class="proj-name">Serenia · Reproductor multimedia</div>
+            <div class="proj-desc">Reproductor de música y vídeo para el navegador al estilo de Spotify, sobre una librería multimedia propia (Kroma): etiquetas y carátulas, ecualizador, letras sincronizadas, efectos de vídeo y app instalable.</div>
+            <div class="proj-tags2"><span class="ptag">JavaScript</span><span class="ptag">HTML</span><span class="ptag">CSS</span><span class="ptag">PWA</span></div>
           </div>
           <div class="proj-arrow" aria-hidden="true"><svg width="24" height="16" viewBox="0 0 24 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M0 8H22M22 8L15 1M22 8L15 15" stroke="#E8186D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
         </a>
-        <a class="proj-row" href="https://github.com/serenaesteve/logos" target="_blank" rel="noopener">
+        <a class="proj-row" href="https://erp.serenaesteve.com/" target="_blank" rel="noopener">
           <div class="proj-num">13</div>
           <div class="proj-body">
-            <div class="proj-name">Logos</div>
-            <div class="proj-desc">Colección de diseños y creación de logotipos con herramientas de diseño.</div>
-            <div class="proj-tags2"><span class="ptag">CSS</span><span class="ptag">HTML</span></div>
+            <div class="proj-name">Sistema de Gestión Empresarial · ERP-CRM</div>
+            <div class="proj-desc">Mini ERP-CRM con clientes, pedidos, facturación con rectificativas, compras, control de stock, usuarios con roles y copias de seguridad.</div>
+            <div class="proj-tags2"><span class="ptag">PHP</span><span class="ptag">JavaScript</span><span class="ptag">SQLite</span><span class="ptag">MySQL</span></div>
           </div>
           <div class="proj-arrow" aria-hidden="true"><svg width="24" height="16" viewBox="0 0 24 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M0 8H22M22 8L15 1M22 8L15 15" stroke="#E8186D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
         </a>
-        <a class="proj-row" href="https://github.com/serenaesteve/pug" target="_blank" rel="noopener">
+        <a class="proj-row" href="https://iu.serenaesteve.com/" target="_blank" rel="noopener">
           <div class="proj-num">14</div>
           <div class="proj-body">
-            <div class="proj-name">Pug · Templating</div>
-            <div class="proj-desc">Proyecto con el motor de plantillas Pug para generación dinámica de HTML.</div>
-            <div class="proj-tags2"><span class="ptag">Pug</span><span class="ptag">HTML</span><span class="ptag">CSS</span></div>
-          </div>
-          <div class="proj-arrow" aria-hidden="true"><svg width="24" height="16" viewBox="0 0 24 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M0 8H22M22 8L15 1M22 8L15 15" stroke="#E8186D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
-        </a>
-        <a class="proj-row" href="https://github.com/serenaesteve/Tailwind" target="_blank" rel="noopener">
-          <div class="proj-num">15</div>
-          <div class="proj-body">
-            <div class="proj-name">Tailwind CSS</div>
-            <div class="proj-desc">Práctica y maquetación de interfaces con el framework Tailwind CSS.</div>
-            <div class="proj-tags2"><span class="ptag">Tailwind</span><span class="ptag">HTML</span></div>
-          </div>
-          <div class="proj-arrow" aria-hidden="true"><svg width="24" height="16" viewBox="0 0 24 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M0 8H22M22 8L15 1M22 8L15 15" stroke="#E8186D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
-        </a>
-        <a class="proj-row" href="https://github.com/serenaesteve/webconpanelcontrol" target="_blank" rel="noopener">
-          <div class="proj-num">16</div>
-          <div class="proj-body">
-            <div class="proj-name">Web con Panel de Control</div>
-            <div class="proj-desc">Sitio web completo con panel de control integrado para gestión de contenido.</div>
-            <div class="proj-tags2"><span class="ptag">HTML</span><span class="ptag">CSS</span><span class="ptag">JS</span></div>
-          </div>
-          <div class="proj-arrow" aria-hidden="true"><svg width="24" height="16" viewBox="0 0 24 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M0 8H22M22 8L15 1M22 8L15 15" stroke="#E8186D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
-        </a>
-        <a class="proj-row" href="https://github.com/serenaesteve/entrenaria" target="_blank" rel="noopener">
-          <div class="proj-num">17</div>
-          <div class="proj-body">
-            <div class="proj-name">Entrenaria</div>
-            <div class="proj-desc">Aplicación web para gestión de entrenamientos y rutinas de ejercicio.</div>
-            <div class="proj-tags2"><span class="ptag">HTML</span><span class="ptag">CSS</span><span class="ptag">JS</span></div>
-          </div>
-          <div class="proj-arrow" aria-hidden="true"><svg width="24" height="16" viewBox="0 0 24 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M0 8H22M22 8L15 1M22 8L15 15" stroke="#E8186D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
-        </a>
-        <a class="proj-row" href="https://github.com/serenaesteve/petshop" target="_blank" rel="noopener">
-          <div class="proj-num">18</div>
-          <div class="proj-body">
-            <div class="proj-name">Pet Shop</div>
-            <div class="proj-desc">Tienda online de productos para mascotas con catálogo y sistema de compra.</div>
-            <div class="proj-tags2"><span class="ptag">HTML</span><span class="ptag">CSS</span><span class="ptag">JS</span></div>
-          </div>
-          <div class="proj-arrow" aria-hidden="true"><svg width="24" height="16" viewBox="0 0 24 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M0 8H22M22 8L15 1M22 8L15 15" stroke="#E8186D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
-        </a>
-        <a class="proj-row" href="https://github.com/serenaesteve/paneldecontrolpetshop" target="_blank" rel="noopener">
-          <div class="proj-num">19</div>
-          <div class="proj-body">
-            <div class="proj-name">Panel de Control Pet Shop</div>
-            <div class="proj-desc">Panel de administración para gestión del inventario y pedidos de la tienda Pet Shop.</div>
-            <div class="proj-tags2"><span class="ptag">HTML</span><span class="ptag">CSS</span><span class="ptag">JS</span><span class="ptag">Python</span></div>
-          </div>
-          <div class="proj-arrow" aria-hidden="true"><svg width="24" height="16" viewBox="0 0 24 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M0 8H22M22 8L15 1M22 8L15 15" stroke="#E8186D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
-        </a>
-        <a class="proj-row" href="https://github.com/serenaesteve/paneladministraciontiendajuguetes" target="_blank" rel="noopener">
-          <div class="proj-num">20</div>
-          <div class="proj-body">
-            <div class="proj-name">Tienda de Juguetes</div>
-            <div class="proj-desc">Panel de administración para gestión completa de una tienda de juguetes.</div>
-            <div class="proj-tags2"><span class="ptag">HTML</span><span class="ptag">CSS</span><span class="ptag">Python</span><span class="ptag">SQL</span></div>
-          </div>
-          <div class="proj-arrow" aria-hidden="true"><svg width="24" height="16" viewBox="0 0 24 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M0 8H22M22 8L15 1M22 8L15 15" stroke="#E8186D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
-        </a>
-      </div>
-      <div class="proj-page" id="page-3">
-        <a class="proj-row" href="https://github.com/serenaesteve/tiendajuguetesmejorada" target="_blank" rel="noopener">
-          <div class="proj-num">21</div>
-          <div class="proj-body">
-            <div class="proj-name">Tienda Juguetes Mejorada</div>
-            <div class="proj-desc">Versión mejorada de la tienda de juguetes con nuevas funcionalidades y diseño optimizado.</div>
-            <div class="proj-tags2"><span class="ptag">HTML</span><span class="ptag">CSS</span><span class="ptag">Python</span><span class="ptag">SQL</span></div>
-          </div>
-          <div class="proj-arrow" aria-hidden="true"><svg width="24" height="16" viewBox="0 0 24 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M0 8H22M22 8L15 1M22 8L15 15" stroke="#E8186D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
-        </a>
-        <a class="proj-row" href="https://github.com/serenaesteve/articulosblogconia" target="_blank" rel="noopener">
-          <div class="proj-num">22</div>
-          <div class="proj-body">
-            <div class="proj-name">Blog Conia · Artículos</div>
-            <div class="proj-desc">Sistema de publicación y gestión de contenidos para blog con arquitectura dinámica.</div>
-            <div class="proj-tags2"><span class="ptag">Python</span><span class="ptag">HTML</span><span class="ptag">CSS</span></div>
-          </div>
-          <div class="proj-arrow" aria-hidden="true"><svg width="24" height="16" viewBox="0 0 24 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M0 8H22M22 8L15 1M22 8L15 15" stroke="#E8186D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
-        </a>
-        <a class="proj-row" href="https://github.com/serenaesteve/webcursoiamejorada" target="_blank" rel="noopener">
-          <div class="proj-num">23</div>
-          <div class="proj-body">
-            <div class="proj-name">Landing Curso IA</div>
-            <div class="proj-desc">Rediseño de landing page para curso de inteligencia artificial. Orientada a conversión y UX.</div>
-            <div class="proj-tags2"><span class="ptag">HTML</span><span class="ptag">CSS</span><span class="ptag">JS</span></div>
-          </div>
-          <div class="proj-arrow" aria-hidden="true"><svg width="24" height="16" viewBox="0 0 24 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M0 8H22M22 8L15 1M22 8L15 15" stroke="#E8186D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
-        </a>
-        <a class="proj-row" href="https://github.com/serenaesteve/getypost-panelthais" target="_blank" rel="noopener">
-          <div class="proj-num">24</div>
-          <div class="proj-body">
-            <div class="proj-name">Panel Admin · Getypost Thais</div>
-            <div class="proj-desc">Panel de administración para gestión de posts y contenido digital de la fotógrafa Thais Esteve.</div>
-            <div class="proj-tags2"><span class="ptag">Python</span><span class="ptag">HTML</span><span class="ptag">CSS</span></div>
-          </div>
-          <div class="proj-arrow" aria-hidden="true"><svg width="24" height="16" viewBox="0 0 24 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M0 8H22M22 8L15 1M22 8L15 15" stroke="#E8186D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
-        </a>
-        <a class="proj-row" href="https://github.com/serenaesteve/posicionamientoseo" target="_blank" rel="noopener">
-          <div class="proj-num">25</div>
-          <div class="proj-body">
-            <div class="proj-name">Posicionamiento SEO</div>
-            <div class="proj-desc">Análisis y optimización de posicionamiento orgánico aplicado a sitios web reales.</div>
-            <div class="proj-tags2"><span class="ptag">HTML</span><span class="ptag">CSS</span><span class="ptag">SEO</span></div>
-          </div>
-          <div class="proj-arrow" aria-hidden="true"><svg width="24" height="16" viewBox="0 0 24 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M0 8H22M22 8L15 1M22 8L15 15" stroke="#E8186D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
-        </a>
-        <a class="proj-row" href="https://github.com/serenaesteve/scrapearweb" target="_blank" rel="noopener">
-          <div class="proj-num">26</div>
-          <div class="proj-body">
-            <div class="proj-name">Web Scraper</div>
-            <div class="proj-desc">Herramienta de extracción y procesamiento automático de datos desde páginas web.</div>
-            <div class="proj-tags2"><span class="ptag">Python</span><span class="ptag">JSON</span></div>
-          </div>
-          <div class="proj-arrow" aria-hidden="true"><svg width="24" height="16" viewBox="0 0 24 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M0 8H22M22 8L15 1M22 8L15 15" stroke="#E8186D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
-        </a>
-        <a class="proj-row" href="https://github.com/serenaesteve/Sistema-de-automatizaci-n-de-gesti-n-de-correos-electr-nicos" target="_blank" rel="noopener">
-          <div class="proj-num">27</div>
-          <div class="proj-body">
-            <div class="proj-name">Sistema de Automatización de Correos</div>
-            <div class="proj-desc">Sistema automatizado de gestión de correos electrónicos. Lectura, clasificación y respuesta automática de emails.</div>
-            <div class="proj-tags2"><span class="ptag">Python</span><span class="ptag">IMAP</span><span class="ptag">Automatización</span></div>
-          </div>
-          <div class="proj-arrow" aria-hidden="true"><svg width="24" height="16" viewBox="0 0 24 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M0 8H22M22 8L15 1M22 8L15 15" stroke="#E8186D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
-        </a>
-        <a class="proj-row" href="https://serenaesteve.github.io/Generador-autom-tico-de-presupuestos-y-facturas/" target="_blank" rel="noopener">
-          <div class="proj-num">28</div>
-          <div class="proj-body">
-            <div class="proj-name">Generador de Presupuestos y Facturas</div>
-            <div class="proj-desc">Aplicación web para generar automáticamente presupuestos y facturas de forma rápida y profesional.</div>
+            <div class="proj-name">Serena IU</div>
+            <div class="proj-desc">Interfaz de usuario personalizada desarrollada con HTML, CSS y JavaScript.</div>
             <div class="proj-tags2"><span class="ptag">HTML</span><span class="ptag">CSS</span><span class="ptag">JavaScript</span></div>
           </div>
           <div class="proj-arrow" aria-hidden="true"><svg width="24" height="16" viewBox="0 0 24 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M0 8H22M22 8L15 1M22 8L15 15" stroke="#E8186D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
         </a>
-        <a class="proj-row" href="https://github.com/serenaesteve/Plataforma-de-clasificaci-n-documental-inteligente" target="_blank" rel="noopener">
-          <div class="proj-num">29</div>
+        <a class="proj-row" href="https://contactos.serenaesteve.com/" target="_blank" rel="noopener">
+          <div class="proj-num">15</div>
           <div class="proj-body">
-            <div class="proj-name">Plataforma de Clasificación Documental</div>
-            <div class="proj-desc">Plataforma inteligente para clasificar y organizar documentos automáticamente usando IA.</div>
-            <div class="proj-tags2"><span class="ptag">Python</span><span class="ptag">IA</span><span class="ptag">Automatización</span></div>
-          </div>
-          <div class="proj-arrow" aria-hidden="true"><svg width="24" height="16" viewBox="0 0 24 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M0 8H22M22 8L15 1M22 8L15 15" stroke="#E8186D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
-        </a>
-        <a class="proj-row" href="https://github.com/serenaesteve/Herramienta-de-extracci-n-autom-tica-de-datos-" target="_blank" rel="noopener">
-          <div class="proj-num">30</div>
-          <div class="proj-body">
-            <div class="proj-name">Herramienta de Extracción Automática de Datos</div>
-            <div class="proj-desc">Herramienta para extraer y procesar datos de forma automática desde distintas fuentes web.</div>
-            <div class="proj-tags2"><span class="ptag">Python</span><span class="ptag">Scraping</span><span class="ptag">Automatización</span></div>
-          </div>
-          <div class="proj-arrow" aria-hidden="true"><svg width="24" height="16" viewBox="0 0 24 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M0 8H22M22 8L15 1M22 8L15 15" stroke="#E8186D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
-        </a>
-      </div>
-      <div class="proj-page" id="page-4">
-        <a class="proj-row" href="https://github.com/serenaesteve/Asistente-virtual-interno-para-empleados-que-permita-consultar-procedimientos" target="_blank" rel="noopener">
-          <div class="proj-num">31</div>
-          <div class="proj-body">
-            <div class="proj-name">Asistente Virtual Interno para Empleados</div>
-            <div class="proj-desc">Asistente virtual con IA para que los empleados puedan consultar procedimientos internos de forma rápida y sencilla.</div>
-            <div class="proj-tags2"><span class="ptag">Python</span><span class="ptag">IA</span><span class="ptag">Flask</span></div>
-          </div>
-          <div class="proj-arrow" aria-hidden="true"><svg width="24" height="16" viewBox="0 0 24 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M0 8H22M22 8L15 1M22 8L15 15" stroke="#E8186D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
-        </a>
-        <a class="proj-row" href="https://github.com/serenaesteve/Chatbot-de-atenci-n-al-cliente-integrado-en-la-p-gina-web" target="_blank" rel="noopener">
-          <div class="proj-num">32</div>
-          <div class="proj-body">
-            <div class="proj-name">Chatbot de Atención al Cliente</div>
-            <div class="proj-desc">Chatbot integrado en página web para atención al cliente automatizada con IA.</div>
-            <div class="proj-tags2"><span class="ptag">Python</span><span class="ptag">IA</span><span class="ptag">HTML</span><span class="ptag">CSS</span></div>
-          </div>
-          <div class="proj-arrow" aria-hidden="true"><svg width="24" height="16" viewBox="0 0 24 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M0 8H22M22 8L15 1M22 8L15 15" stroke="#E8186D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
-        </a>
-        <a class="proj-row" href="https://github.com/serenaesteve/Sistema-de-respuesta-autom-tica-a-consultas-frecuentes-de-clientes" target="_blank" rel="noopener">
-          <div class="proj-num">33</div>
-          <div class="proj-body">
-            <div class="proj-name">Sistema de Respuesta Automática a Consultas</div>
-            <div class="proj-desc">Sistema automatizado que responde consultas frecuentes de clientes usando IA.</div>
-            <div class="proj-tags2"><span class="ptag">Python</span><span class="ptag">IA</span><span class="ptag">Automatización</span></div>
-          </div>
-          <div class="proj-arrow" aria-hidden="true"><svg width="24" height="16" viewBox="0 0 24 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M0 8H22M22 8L15 1M22 8L15 15" stroke="#E8186D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
-        </a>
-        <a class="proj-row" href="https://github.com/serenaesteve/Plataforma-de-an-lisis-de-ventas-que-genera-informes-autom-ticos-y-detecte-tendencias-comerciales." target="_blank" rel="noopener">
-          <div class="proj-num">34</div>
-          <div class="proj-body">
-            <div class="proj-name">Plataforma de Análisis de Ventas</div>
-            <div class="proj-desc">Plataforma que genera informes automáticos y detecta tendencias comerciales a partir de datos de ventas.</div>
-            <div class="proj-tags2"><span class="ptag">Python</span><span class="ptag">IA</span><span class="ptag">SQL</span><span class="ptag">Automatización</span></div>
-          </div>
-          <div class="proj-arrow" aria-hidden="true"><svg width="24" height="16" viewBox="0 0 24 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M0 8H22M22 8L15 1M22 8L15 15" stroke="#E8186D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
-        </a>
-        <a class="proj-row" href="https://github.com/serenaesteve/Panel-de-control-empresarial-con-indicadores-clave-de-rendimiento-generados-autom-ticamente-" target="_blank" rel="noopener">
-          <div class="proj-num">35</div>
-          <div class="proj-body">
-            <div class="proj-name">Panel de Control Empresarial con KPIs</div>
-            <div class="proj-desc">Panel de control empresarial con indicadores clave de rendimiento generados automáticamente.</div>
-            <div class="proj-tags2"><span class="ptag">Python</span><span class="ptag">SQL</span><span class="ptag">IA</span><span class="ptag">Automatización</span></div>
-          </div>
-          <div class="proj-arrow" aria-hidden="true"><svg width="24" height="16" viewBox="0 0 24 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M0 8H22M22 8L15 1M22 8L15 15" stroke="#E8186D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
-        </a>
-        <a class="proj-row" href="https://github.com/serenaesteve/-Sistema-predictivo-b-sico-para-estimaci-n-de-demanda-o-previsi-n-de-ventas-futuras." target="_blank" rel="noopener">
-          <div class="proj-num">36</div>
-          <div class="proj-body">
-            <div class="proj-name">Sistema Predictivo de Demanda y Ventas</div>
-            <div class="proj-desc">Sistema predictivo básico para estimación de demanda y previsión de ventas futuras mediante IA.</div>
-            <div class="proj-tags2"><span class="ptag">Python</span><span class="ptag">IA</span><span class="ptag">SQL</span><span class="ptag">Datos</span></div>
-          </div>
-          <div class="proj-arrow" aria-hidden="true"><svg width="24" height="16" viewBox="0 0 24 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M0 8H22M22 8L15 1M22 8L15 15" stroke="#E8186D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
-        </a>
-        <a class="proj-row" href="https://github.com/serenaesteve/Herramienta-de-segmentaci-n-autom-tica-de-clientes-seg-n-comportamiento-de-compra" target="_blank" rel="noopener">
-          <div class="proj-num">37</div>
-          <div class="proj-body">
-            <div class="proj-name">Segmentación Automática de Clientes</div>
-            <div class="proj-desc">Herramienta que segmenta clientes automáticamente según su comportamiento de compra usando IA.</div>
-            <div class="proj-tags2"><span class="ptag">Python</span><span class="ptag">IA</span><span class="ptag">SQL</span><span class="ptag">Datos</span></div>
-          </div>
-          <div class="proj-arrow" aria-hidden="true"><svg width="24" height="16" viewBox="0 0 24 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M0 8H22M22 8L15 1M22 8L15 15" stroke="#E8186D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
-        </a>
-        <a class="proj-row" href="https://github.com/serenaesteve/ilove-pdf" target="_blank" rel="noopener">
-          <div class="proj-num">38</div>
-          <div class="proj-body">
-            <div class="proj-name">iLove PDF</div>
-            <div class="proj-desc">Herramienta para gestionar, convertir y manipular archivos PDF de forma sencilla.</div>
-            <div class="proj-tags2"><span class="ptag">Python</span><span class="ptag">PDF</span><span class="ptag">HTML</span></div>
-          </div>
-          <div class="proj-arrow" aria-hidden="true"><svg width="24" height="16" viewBox="0 0 24 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M0 8H22M22 8L15 1M22 8L15 15" stroke="#E8186D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
-        </a>
-        <a class="proj-row" href="https://github.com/serenaesteve/Sistema-inteligente-de-seguimiento-de-oportunidades-comerciales-y-generaci-n-de-alertas-de-negocio." target="_blank" rel="noopener">
-          <div class="proj-num">39</div>
-          <div class="proj-body">
-            <div class="proj-name">Seguimiento Inteligente de Oportunidades Comerciales</div>
-            <div class="proj-desc">Sistema inteligente de seguimiento de oportunidades comerciales y generación de alertas de negocio.</div>
-            <div class="proj-tags2"><span class="ptag">Python</span><span class="ptag">IA</span><span class="ptag">SQL</span><span class="ptag">Automatización</span></div>
-          </div>
-          <div class="proj-arrow" aria-hidden="true"><svg width="24" height="16" viewBox="0 0 24 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M0 8H22M22 8L15 1M22 8L15 15" stroke="#E8186D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
-        </a>
-        <a class="proj-row" href="https://github.com/serenaesteve/Asistente-whatsapp" target="_blank" rel="noopener">
-          <div class="proj-num">40</div>
-          <div class="proj-body">
-            <div class="proj-name">Asistente WhatsApp</div>
-            <div class="proj-desc">Asistente inteligente integrado en WhatsApp para automatizar respuestas y gestionar consultas.</div>
-            <div class="proj-tags2"><span class="ptag">Python</span><span class="ptag">IA</span><span class="ptag">WhatsApp</span><span class="ptag">Automatización</span></div>
-          </div>
-          <div class="proj-arrow" aria-hidden="true"><svg width="24" height="16" viewBox="0 0 24 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M0 8H22M22 8L15 1M22 8L15 15" stroke="#E8186D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
-        </a>
-      </div>
-      <div class="proj-page" id="page-5">
-        <a class="proj-row" href="https://github.com/serenaesteve/Automatizaci-n-de-procesos-administrativos-repetitivos-mediante-flujos-de-trabajo-digitales." target="_blank" rel="noopener">
-          <div class="proj-num">41</div>
-          <div class="proj-body">
-            <div class="proj-name">Automatización de Procesos Administrativos</div>
-            <div class="proj-desc">Automatización de procesos administrativos repetitivos mediante flujos de trabajo digitales.</div>
-            <div class="proj-tags2"><span class="ptag">Python</span><span class="ptag">Automatización</span><span class="ptag">Flujos</span></div>
-          </div>
-          <div class="proj-arrow" aria-hidden="true"><svg width="24" height="16" viewBox="0 0 24 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M0 8H22M22 8L15 1M22 8L15 15" stroke="#E8186D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
-        </a>
-        <a class="proj-row" href="https://github.com/serenaesteve/Plataforma-de-digitalizaci-n-y-organizaci-n-centralizada-de-documentos-empresariales." target="_blank" rel="noopener">
-          <div class="proj-num">42</div>
-          <div class="proj-body">
-            <div class="proj-name">Plataforma de Digitalización de Documentos</div>
-            <div class="proj-desc">Plataforma de digitalización y organización centralizada de documentos empresariales.</div>
-            <div class="proj-tags2"><span class="ptag">Python</span><span class="ptag">Flask</span><span class="ptag">SQL</span></div>
-          </div>
-          <div class="proj-arrow" aria-hidden="true"><svg width="24" height="16" viewBox="0 0 24 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M0 8H22M22 8L15 1M22 8L15 15" stroke="#E8186D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
-        </a>
-        <a class="proj-row" href="https://github.com/serenaesteve/Asistente-para-generaci-n-autom-tica-de-informes-empresariales-peri-dicos." target="_blank" rel="noopener">
-          <div class="proj-num">43</div>
-          <div class="proj-body">
-            <div class="proj-name">Asistente para Generación de Informes Empresariales</div>
-            <div class="proj-desc">Asistente para la generación automática de informes empresariales periódicos con IA.</div>
-            <div class="proj-tags2"><span class="ptag">Python</span><span class="ptag">IA</span><span class="ptag">Automatización</span></div>
-          </div>
-          <div class="proj-arrow" aria-hidden="true"><svg width="24" height="16" viewBox="0 0 24 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M0 8H22M22 8L15 1M22 8L15 15" stroke="#E8186D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
-        </a>
-        <a class="proj-row" href="https://github.com/serenaesteve/Herramienta-de-apoyo-a-la-toma-de-decisiones-basada-en-an-lisis-autom-tico-de-datos-hist-ricos." target="_blank" rel="noopener">
-          <div class="proj-num">44</div>
-          <div class="proj-body">
-            <div class="proj-name">Herramienta de Apoyo a la Toma de Decisiones</div>
-            <div class="proj-desc">Herramienta de apoyo a la toma de decisiones basada en análisis automático de datos históricos.</div>
-            <div class="proj-tags2"><span class="ptag">Python</span><span class="ptag">IA</span><span class="ptag">Datos</span></div>
-          </div>
-          <div class="proj-arrow" aria-hidden="true"><svg width="24" height="16" viewBox="0 0 24 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M0 8H22M22 8L15 1M22 8L15 15" stroke="#E8186D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
-        </a>
-        <a class="proj-row" href="https://github.com/serenaesteve/Sistema-de-an-lisis-de-satisfacci-n-del-cliente-mediante-procesamiento-de-opiniones-" target="_blank" rel="noopener">
-          <div class="proj-num">45</div>
-          <div class="proj-body">
-            <div class="proj-name">Sistema de Análisis de Satisfacción del Cliente</div>
-            <div class="proj-desc">Sistema de análisis de satisfacción del cliente mediante procesamiento de opiniones.</div>
-            <div class="proj-tags2"><span class="ptag">Python</span><span class="ptag">IA</span><span class="ptag">NLP</span></div>
-          </div>
-          <div class="proj-arrow" aria-hidden="true"><svg width="24" height="16" viewBox="0 0 24 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M0 8H22M22 8L15 1M22 8L15 15" stroke="#E8186D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
-        </a>
-        <a class="proj-row" href="https://github.com/serenaesteve/Copiloto-empresarial-entrenado-con-la-documentaci-n-interna-de-la-empresa." target="_blank" rel="noopener">
-          <div class="proj-num">46</div>
-          <div class="proj-body">
-            <div class="proj-name">Copiloto Empresarial con Documentación Interna</div>
-            <div class="proj-desc">Copiloto empresarial entrenado con la documentación interna de la empresa para asistir a empleados.</div>
-            <div class="proj-tags2"><span class="ptag">Python</span><span class="ptag">IA</span><span class="ptag">Flask</span></div>
-          </div>
-          <div class="proj-arrow" aria-hidden="true"><svg width="24" height="16" viewBox="0 0 24 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M0 8H22M22 8L15 1M22 8L15 15" stroke="#E8186D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
-        </a>
-        <a class="proj-row" href="https://github.com/serenaesteve/Sistema-de-automatizaci-n-de-tareas-de-recursos-humanos-como-gesti-n-de-solicitudes-de-curr-culos." target="_blank" rel="noopener">
-          <div class="proj-num">47</div>
-          <div class="proj-body">
-            <div class="proj-name">Sistema de Automatización de Recursos Humanos</div>
-            <div class="proj-desc">Automatización de tareas de recursos humanos como gestión de solicitudes y currículos.</div>
-            <div class="proj-tags2"><span class="ptag">Python</span><span class="ptag">IA</span><span class="ptag">Automatización</span></div>
-          </div>
-          <div class="proj-arrow" aria-hidden="true"><svg width="24" height="16" viewBox="0 0 24 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M0 8H22M22 8L15 1M22 8L15 15" stroke="#E8186D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
-        </a>
-        <a class="proj-row" href="https://github.com/serenaesteve/Plataforma-de-control-y-an-lisis-de-productividad-interna." target="_blank" rel="noopener">
-          <div class="proj-num">48</div>
-          <div class="proj-body">
-            <div class="proj-name">Plataforma de Control y Análisis de Productividad</div>
-            <div class="proj-desc">Plataforma para el control y análisis de productividad interna de equipos y empresas.</div>
-            <div class="proj-tags2"><span class="ptag">Python</span><span class="ptag">Flask</span><span class="ptag">SQL</span></div>
-          </div>
-          <div class="proj-arrow" aria-hidden="true"><svg width="24" height="16" viewBox="0 0 24 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M0 8H22M22 8L15 1M22 8L15 15" stroke="#E8186D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
-        </a>
-        <a class="proj-row" href="https://github.com/serenaesteve/Herramienta-de-generaci-n-autom-tica-de-contenidos-comerciales-o-comunicaciones-corporativas." target="_blank" rel="noopener">
-          <div class="proj-num">49</div>
-          <div class="proj-body">
-            <div class="proj-name">Generación Automática de Contenidos Corporativos</div>
-            <div class="proj-desc">Herramienta de generación automática de contenidos comerciales y comunicaciones corporativas con IA.</div>
-            <div class="proj-tags2"><span class="ptag">Python</span><span class="ptag">IA</span><span class="ptag">Automatización</span></div>
-          </div>
-          <div class="proj-arrow" aria-hidden="true"><svg width="24" height="16" viewBox="0 0 24 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M0 8H22M22 8L15 1M22 8L15 15" stroke="#E8186D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
-        </a>
-        <a class="proj-row" href="https://github.com/serenaesteve/Sistema-de-apoyo-a-la-gesti-n-comercial-que-sugiera-acciones-de-seguimiento-con-clientes." target="_blank" rel="noopener">
-          <div class="proj-num">50</div>
-          <div class="proj-body">
-            <div class="proj-name">Sistema de Apoyo a la Gestión Comercial</div>
-            <div class="proj-desc">Sistema que sugiere acciones de seguimiento con clientes para apoyar la gestión comercial.</div>
-            <div class="proj-tags2"><span class="ptag">Python</span><span class="ptag">IA</span><span class="ptag">SQL</span></div>
-          </div>
-          <div class="proj-arrow" aria-hidden="true"><svg width="24" height="16" viewBox="0 0 24 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M0 8H22M22 8L15 1M22 8L15 15" stroke="#E8186D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
-        </a>
-      </div>
-      <div class="proj-page" id="page-6">
-        <a class="proj-row" href="https://github.com/serenaesteve/Noir-Detective-" target="_blank" rel="noopener">
-          <div class="proj-num">51</div>
-          <div class="proj-body">
-            <div class="proj-name">Noir Detective</div>
-            <div class="proj-desc">Juego de aventura noir interactivo con narrativa y toma de decisiones.</div>
-            <div class="proj-tags2"><span class="ptag">Python</span><span class="ptag">IA</span><span class="ptag">Juego</span></div>
-          </div>
-          <div class="proj-arrow" aria-hidden="true"><svg width="24" height="16" viewBox="0 0 24 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M0 8H22M22 8L15 1M22 8L15 15" stroke="#E8186D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
-        </a>
-        <a class="proj-row" href="https://github.com/serenaesteve/Plataforma-de-digitalizaci-n-accesible-para-peque-as-empresas-con-implantaci-n-r-pida-y-bajo-coste." target="_blank" rel="noopener">
-          <div class="proj-num">52</div>
-          <div class="proj-body">
-            <div class="proj-name">Plataforma de Digitalización para Pequeñas Empresas</div>
-            <div class="proj-desc">Plataforma de digitalización accesible para pequeñas empresas con implantación rápida y bajo coste.</div>
-            <div class="proj-tags2"><span class="ptag">Python</span><span class="ptag">Flask</span><span class="ptag">SQL</span></div>
-          </div>
-          <div class="proj-arrow" aria-hidden="true"><svg width="24" height="16" viewBox="0 0 24 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M0 8H22M22 8L15 1M22 8L15 15" stroke="#E8186D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
-        </a>
-        <a class="proj-row" href="https://github.com/serenaesteve/-Servicio-de-auditor-a-tecnol-gica-y-diagn-stico-de-madurez-digital-empresarial." target="_blank" rel="noopener">
-          <div class="proj-num">53</div>
-          <div class="proj-body">
-            <div class="proj-name">Servicio de Auditoría Tecnológica Empresarial</div>
-            <div class="proj-desc">Servicio de auditoría tecnológica y diagnóstico de madurez digital empresarial.</div>
-            <div class="proj-tags2"><span class="ptag">Python</span><span class="ptag">Flask</span><span class="ptag">SQL</span></div>
-          </div>
-          <div class="proj-arrow" aria-hidden="true"><svg width="24" height="16" viewBox="0 0 24 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M0 8H22M22 8L15 1M22 8L15 15" stroke="#E8186D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
-        </a>
-        <a class="proj-row" href="https://github.com/serenaesteve/Plataforma-de-integraci-n-de-datos-procedentes-de-distintos-programas-empresariales-existentes." target="_blank" rel="noopener">
-          <div class="proj-num">54</div>
-          <div class="proj-body">
-            <div class="proj-name">Plataforma de Integración de Datos Empresariales</div>
-            <div class="proj-desc">Plataforma de integración de datos procedentes de distintos programas empresariales existentes.</div>
-            <div class="proj-tags2"><span class="ptag">Python</span><span class="ptag">Flask</span><span class="ptag">SQL</span></div>
-          </div>
-          <div class="proj-arrow" aria-hidden="true"><svg width="24" height="16" viewBox="0 0 24 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M0 8H22M22 8L15 1M22 8L15 15" stroke="#E8186D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
-        </a>
-        <a class="proj-row" href="https://github.com/serenaesteve/-Sistema-de-implantaci-n-progresiva-de-IA-adaptado-al-crecimiento-de-la-empresa." target="_blank" rel="noopener">
-          <div class="proj-num">55</div>
-          <div class="proj-body">
-            <div class="proj-name">Sistema de Implantación Progresiva de IA</div>
-            <div class="proj-desc">Sistema de implantación progresiva de IA adaptado al crecimiento de la empresa.</div>
-            <div class="proj-tags2"><span class="ptag">Python</span><span class="ptag">IA</span><span class="ptag">Flask</span></div>
-          </div>
-          <div class="proj-arrow" aria-hidden="true"><svg width="24" height="16" viewBox="0 0 24 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M0 8H22M22 8L15 1M22 8L15 15" stroke="#E8186D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
-        </a>
-        <a class="proj-row" href="https://github.com/serenaesteve/Herramienta-de-organizaci-n-autom-tica-de-agendas-y-tareas-empresariales." target="_blank" rel="noopener">
-          <div class="proj-num">56</div>
-          <div class="proj-body">
-            <div class="proj-name">Organización Automática de Agendas y Tareas</div>
-            <div class="proj-desc">Herramienta de organización automática de agendas y tareas empresariales con IA.</div>
-            <div class="proj-tags2"><span class="ptag">Python</span><span class="ptag">IA</span><span class="ptag">Automatización</span></div>
-          </div>
-          <div class="proj-arrow" aria-hidden="true"><svg width="24" height="16" viewBox="0 0 24 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M0 8H22M22 8L15 1M22 8L15 15" stroke="#E8186D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
-        </a>
-        <a class="proj-row" href="https://github.com/serenaesteve/Sistema-de-automatizaci-n-de-procesos-de-atenci-n-postventa." target="_blank" rel="noopener">
-          <div class="proj-num">57</div>
-          <div class="proj-body">
-            <div class="proj-name">Sistema de Automatización de Atención Postventa</div>
-            <div class="proj-desc">Sistema de automatización de procesos de atención postventa al cliente.</div>
-            <div class="proj-tags2"><span class="ptag">Python</span><span class="ptag">IA</span><span class="ptag">Automatización</span></div>
-          </div>
-          <div class="proj-arrow" aria-hidden="true"><svg width="24" height="16" viewBox="0 0 24 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M0 8H22M22 8L15 1M22 8L15 15" stroke="#E8186D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
-        </a>
-        <a class="proj-row" href="https://github.com/serenaesteve/Servicio-de-mantenimiento-y-mejora-continua-de-soluciones-de-inteligencia-artificial-implantadas." target="_blank" rel="noopener">
-          <div class="proj-num">58</div>
-          <div class="proj-body">
-            <div class="proj-name">Servicio de Mantenimiento de Soluciones IA</div>
-            <div class="proj-desc">Servicio de mantenimiento y mejora continua de soluciones de inteligencia artificial implantadas.</div>
-            <div class="proj-tags2"><span class="ptag">Python</span><span class="ptag">IA</span><span class="ptag">Flask</span></div>
-          </div>
-          <div class="proj-arrow" aria-hidden="true"><svg width="24" height="16" viewBox="0 0 24 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M0 8H22M22 8L15 1M22 8L15 15" stroke="#E8186D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
-        </a>
-        <a class="proj-row" href="https://github.com/serenaesteve/spower" target="_blank" rel="noopener">
-          <div class="proj-num">59</div>
-          <div class="proj-body">
-            <div class="proj-name">SPower</div>
-            <div class="proj-desc">Aplicación web desarrollada con Python y Flask.</div>
-            <div class="proj-tags2"><span class="ptag">Python</span><span class="ptag">Flask</span><span class="ptag">SQL</span></div>
-          </div>
-          <div class="proj-arrow" aria-hidden="true"><svg width="24" height="16" viewBox="0 0 24 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M0 8H22M22 8L15 1M22 8L15 15" stroke="#E8186D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
-        </a>
-        <a class="proj-row" href="https://github.com/serenaesteve/Rag-Serena-" target="_blank" rel="noopener">
-          <div class="proj-num">60</div>
-          <div class="proj-body">
-            <div class="proj-name">RAG Serena</div>
-            <div class="proj-desc">Sistema RAG (Retrieval-Augmented Generation) personalizado con IA local.</div>
-            <div class="proj-tags2"><span class="ptag">Python</span><span class="ptag">IA</span><span class="ptag">RAG</span></div>
-          </div>
-          <div class="proj-arrow" aria-hidden="true"><svg width="24" height="16" viewBox="0 0 24 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M0 8H22M22 8L15 1M22 8L15 15" stroke="#E8186D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
-        </a>
-      </div>
-      <div class="proj-page" id="page-7">
-        <a class="proj-row" href="https://github.com/serenaesteve/Carta-digital-con-IA-para-restaurantes" target="_blank" rel="noopener">
-          <div class="proj-num">61</div>
-          <div class="proj-body">
-            <div class="proj-name">Carta Digital con IA para Restaurantes</div>
-            <div class="proj-desc">Carta digital interactiva con IA para restaurantes, con recomendaciones personalizadas.</div>
-            <div class="proj-tags2"><span class="ptag">Python</span><span class="ptag">IA</span><span class="ptag">Flask</span></div>
-          </div>
-          <div class="proj-arrow" aria-hidden="true"><svg width="24" height="16" viewBox="0 0 24 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M0 8H22M22 8L15 1M22 8L15 15" stroke="#E8186D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
-        </a>
-        <a class="proj-row" href="https://github.com/serenaesteve/Plataforma-de-gesti-n-de-candidatos-con-IA" target="_blank" rel="noopener">
-          <div class="proj-num">62</div>
-          <div class="proj-body">
-            <div class="proj-name">Plataforma de Gestión de Candidatos con IA</div>
-            <div class="proj-desc">Plataforma para la gestión de candidatos en procesos de selección asistida por IA.</div>
-            <div class="proj-tags2"><span class="ptag">Python</span><span class="ptag">IA</span><span class="ptag">Flask</span></div>
-          </div>
-          <div class="proj-arrow" aria-hidden="true"><svg width="24" height="16" viewBox="0 0 24 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M0 8H22M22 8L15 1M22 8L15 15" stroke="#E8186D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
-        </a>
-        <a class="proj-row" href="https://portify.es/" target="_blank" rel="noopener">
-          <div class="proj-num">63</div>
-          <div class="proj-body">
-            <div class="proj-name">Portify</div>
-            <div class="proj-desc">Plataforma para crear portfolios profesionales con IA de forma rápida y sencilla.</div>
-            <div class="proj-tags2"><span class="ptag">Python</span><span class="ptag">IA</span><span class="ptag">Flask</span></div>
-          </div>
-          <div class="proj-arrow" aria-hidden="true"><svg width="24" height="16" viewBox="0 0 24 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M0 8H22M22 8L15 1M22 8L15 15" stroke="#E8186D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
-        </a>
-        <a class="proj-row" href="https://github.com/serenaesteve/Jefry" target="_blank" rel="noopener">
-          <div class="proj-num">64</div>
-          <div class="proj-body">
-            <div class="proj-name">Jefry</div>
-            <div class="proj-desc">Asistente inteligente desarrollado con Python e IA local.</div>
-            <div class="proj-tags2"><span class="ptag">Python</span><span class="ptag">IA</span><span class="ptag">Flask</span></div>
-          </div>
-          <div class="proj-arrow" aria-hidden="true"><svg width="24" height="16" viewBox="0 0 24 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M0 8H22M22 8L15 1M22 8L15 15" stroke="#E8186D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
-        </a>
-        <a class="proj-row" href="https://github.com/serenaesteve/fichaje-labora-TAME-" target="_blank" rel="noopener">
-          <div class="proj-num">65</div>
-          <div class="proj-body">
-            <div class="proj-name">Fichaje Labora TAME</div>
-            <div class="proj-desc">Sistema de control de fichaje para TAME Formación integrado con Labora.</div>
-            <div class="proj-tags2"><span class="ptag">Python</span><span class="ptag">Flask</span><span class="ptag">SQL</span></div>
-          </div>
-          <div class="proj-arrow" aria-hidden="true"><svg width="24" height="16" viewBox="0 0 24 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M0 8H22M22 8L15 1M22 8L15 15" stroke="#E8186D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
-        </a>
-        <a class="proj-row" href="https://github.com/serenaesteve/SAO-LABORA" target="_blank" rel="noopener">
-          <div class="proj-num">66</div>
-          <div class="proj-body">
-            <div class="proj-name">SAO Labora</div>
-            <div class="proj-desc">Plataforma de gestión y automatización para Labora desarrollada para TAME Formación.</div>
-            <div class="proj-tags2"><span class="ptag">Python</span><span class="ptag">Flask</span><span class="ptag">SQL</span></div>
-          </div>
-          <div class="proj-arrow" aria-hidden="true"><svg width="24" height="16" viewBox="0 0 24 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M0 8H22M22 8L15 1M22 8L15 15" stroke="#E8186D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
-        </a>
-        <a class="proj-row" href="https://github.com/serenaesteve/LABORA-Tame-" target="_blank" rel="noopener">
-          <div class="proj-num">67</div>
-          <div class="proj-body">
-            <div class="proj-name">Labora TAME</div>
-            <div class="proj-desc">Sistema de gestión de prácticas y formación para TAME Formación integrado con Labora.</div>
-            <div class="proj-tags2"><span class="ptag">Python</span><span class="ptag">Flask</span><span class="ptag">SQL</span></div>
-          </div>
-          <div class="proj-arrow" aria-hidden="true"><svg width="24" height="16" viewBox="0 0 24 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M0 8H22M22 8L15 1M22 8L15 15" stroke="#E8186D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
-        </a>
-        <a class="proj-row" href="https://github.com/serenaesteve/saas-competencia" target="_blank" rel="noopener">
-          <div class="proj-num">68</div>
-          <div class="proj-body">
-            <div class="proj-name">SaaS Competencia</div>
-            <div class="proj-desc">Herramienta SaaS para el análisis y seguimiento de la competencia empresarial.</div>
-            <div class="proj-tags2"><span class="ptag">Python</span><span class="ptag">Flask</span><span class="ptag">SQL</span></div>
+            <div class="proj-name">Gestor de Contactos</div>
+            <div class="proj-desc">Agenda de contactos en fichas: añadir, buscar y editar, y exportar o importar la agenda entera en CSV, JSON o XML. Tiene versión de escritorio con Tkinter y versión web con cuentas.</div>
+            <div class="proj-tags2"><span class="ptag">Python</span><span class="ptag">Ficheros</span><span class="ptag">Tkinter</span><span class="ptag">JSON</span></div>
           </div>
           <div class="proj-arrow" aria-hidden="true"><svg width="24" height="16" viewBox="0 0 24 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M0 8H22M22 8L15 1M22 8L15 15" stroke="#E8186D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
         </a>
         <a class="proj-row" href="https://github.com/serenaesteve/tabletop" target="_blank" rel="noopener">
-          <div class="proj-num">69</div>
+          <div class="proj-num">16</div>
           <div class="proj-body">
             <div class="proj-name">TableTop Tracker</div>
             <div class="proj-desc">Seguimiento de partidas de juegos de mesa con ranking Elo multijugador, recomendador y asistente IA.</div>
@@ -1375,32 +991,638 @@ html[data-theme="dark"] .code-term{background:linear-gradient(180deg,rgba(255,25
           </div>
           <div class="proj-arrow" aria-hidden="true"><svg width="24" height="16" viewBox="0 0 24 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M0 8H22M22 8L15 1M22 8L15 15" stroke="#E8186D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
         </a>
+        <a class="proj-row" href="https://github.com/serenaesteve/saas-competencia" target="_blank" rel="noopener">
+          <div class="proj-num">17</div>
+          <div class="proj-body">
+            <div class="proj-name">SaaS Competencia</div>
+            <div class="proj-desc">BizScan: analiza la web de un competidor a partir de su URL. Descarga la página, la resume con Llama 3 en local (Ollama) y guarda cada análisis en tu cuenta.</div>
+            <div class="proj-tags2"><span class="ptag">Python</span><span class="ptag">Flask</span><span class="ptag">IA</span><span class="ptag">Scraping</span></div>
+          </div>
+          <div class="proj-arrow" aria-hidden="true"><svg width="24" height="16" viewBox="0 0 24 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M0 8H22M22 8L15 1M22 8L15 15" stroke="#E8186D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        </a>
         <a class="proj-row" href="https://sgt.serenaesteve.com" target="_blank" rel="noopener">
+          <div class="proj-num">18</div>
+          <div class="proj-body">
+            <div class="proj-name">APEX 峠 · Configurador de coches 3D</div>
+            <div class="proj-desc">Configurador de coches deportivos con modelos 3D reales de 10 marcas: eliges modelo, color y carrocería con un presupuesto y lo guardas en tu garaje. Con cuentas de usuario, hecho con Flask y Three.js.</div>
+            <div class="proj-tags2"><span class="ptag">Three.js</span><span class="ptag">JavaScript</span><span class="ptag">3D</span><span class="ptag">Flask</span></div>
+          </div>
+          <div class="proj-arrow" aria-hidden="true"><svg width="24" height="16" viewBox="0 0 24 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M0 8H22M22 8L15 1M22 8L15 15" stroke="#E8186D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        </a>
+      </div>
+      <div class="proj-page" id="page-2">
+        <a class="proj-row" href="https://github.com/serenaesteve/fichaje-labora-TAME-" target="_blank" rel="noopener">
+          <div class="proj-num">19</div>
+          <div class="proj-body">
+            <div class="proj-name">Fichaje Labora TAME</div>
+            <div class="proj-desc">Control horario para TAME Formación: fichaje desde un terminal, horarios teóricos, festivos, calendario y resumen semanal, y alertas cuando algo no cuadra. Con acceso para administración y para cada empleado.</div>
+            <div class="proj-tags2"><span class="ptag">PHP</span><span class="ptag">SQLite</span></div>
+          </div>
+          <div class="proj-arrow" aria-hidden="true"><svg width="24" height="16" viewBox="0 0 24 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M0 8H22M22 8L15 1M22 8L15 15" stroke="#E8186D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        </a>
+        <a class="proj-row" href="https://github.com/serenaesteve/Jefry" target="_blank" rel="noopener">
+          <div class="proj-num">20</div>
+          <div class="proj-body">
+            <div class="proj-name">Jefry</div>
+            <div class="proj-desc">Asistente de IA para WhatsApp: contesta cuando lo llamas por su nombre y usa documentos propios como base de conocimiento (RAG con ChromaDB), con Llama 3.2 en local mediante Ollama.</div>
+            <div class="proj-tags2"><span class="ptag">Python</span><span class="ptag">IA</span><span class="ptag">RAG</span><span class="ptag">WhatsApp</span></div>
+          </div>
+          <div class="proj-arrow" aria-hidden="true"><svg width="24" height="16" viewBox="0 0 24 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M0 8H22M22 8L15 1M22 8L15 15" stroke="#E8186D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        </a>
+        <a class="proj-row" href="https://github.com/serenaesteve/SAO-LABORA" target="_blank" rel="noopener">
+          <div class="proj-num">21</div>
+          <div class="proj-body">
+            <div class="proj-name">SAO Labora</div>
+            <div class="proj-desc">Gestión de las prácticas en empresa (FCT) de los certificados de profesionalidad de Labora: alumnos, empresas y prácticas, con acuerdos y planes en PDF que se generan solos, avisos por correo y registro de cambios.</div>
+            <div class="proj-tags2"><span class="ptag">Python</span><span class="ptag">Flask</span><span class="ptag">SQLite</span><span class="ptag">PDF</span></div>
+          </div>
+          <div class="proj-arrow" aria-hidden="true"><svg width="24" height="16" viewBox="0 0 24 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M0 8H22M22 8L15 1M22 8L15 15" stroke="#E8186D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        </a>
+        <a class="proj-row" href="https://github.com/serenaesteve/LABORA-Tame-" target="_blank" rel="noopener">
+          <div class="proj-num">22</div>
+          <div class="proj-body">
+            <div class="proj-name">Labora TAME</div>
+            <div class="proj-desc">Selección de alumnos para los cursos de formación de TAME: inscripción pública con confirmación por correo y código QR, gestión de cursos y alumnos, ayuda de Llama 3 y exportación a CSV y Excel.</div>
+            <div class="proj-tags2"><span class="ptag">Python</span><span class="ptag">Flask</span><span class="ptag">SQLite</span><span class="ptag">IA</span></div>
+          </div>
+          <div class="proj-arrow" aria-hidden="true"><svg width="24" height="16" viewBox="0 0 24 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M0 8H22M22 8L15 1M22 8L15 15" stroke="#E8186D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        </a>
+        <a class="proj-row" href="https://github.com/serenaesteve/Carta-digital-con-IA-para-restaurantes" target="_blank" rel="noopener">
+          <div class="proj-num">23</div>
+          <div class="proj-body">
+            <div class="proj-name">Carta Digital con IA para Restaurantes</div>
+            <div class="proj-desc">s.menu: carta digital para restaurantes con código QR. El restaurante gestiona sus platos, Llama 3 redacta las descripciones y los clientes pueden preguntar a un chat sobre la carta.</div>
+            <div class="proj-tags2"><span class="ptag">Python</span><span class="ptag">Flask</span><span class="ptag">IA</span><span class="ptag">Ollama</span></div>
+          </div>
+          <div class="proj-arrow" aria-hidden="true"><svg width="24" height="16" viewBox="0 0 24 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M0 8H22M22 8L15 1M22 8L15 15" stroke="#E8186D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        </a>
+        <a class="proj-row" href="https://github.com/serenaesteve/Plataforma-de-gesti-n-de-candidatos-con-IA" target="_blank" rel="noopener">
+          <div class="proj-num">24</div>
+          <div class="proj-body">
+            <div class="proj-name">Plataforma de Gestión de Candidatos con IA</div>
+            <div class="proj-desc">s.hire: gestión de procesos de selección. Creas ofertas, subes los CV en PDF y Llama 3 en local valora cuánto encaja cada candidato; cada uno tiene su estado y sus notas.</div>
+            <div class="proj-tags2"><span class="ptag">Python</span><span class="ptag">Flask</span><span class="ptag">IA</span><span class="ptag">PDF</span></div>
+          </div>
+          <div class="proj-arrow" aria-hidden="true"><svg width="24" height="16" viewBox="0 0 24 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M0 8H22M22 8L15 1M22 8L15 15" stroke="#E8186D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        </a>
+        <a class="proj-row" href="https://portify.es/" target="_blank" rel="noopener">
+          <div class="proj-num">25</div>
+          <div class="proj-body">
+            <div class="proj-name">Portify</div>
+            <div class="proj-desc">Plataforma para crear portfolios profesionales con IA de forma rápida y sencilla.</div>
+            <div class="proj-tags2"><span class="ptag">Python</span><span class="ptag">IA</span><span class="ptag">Flask</span></div>
+          </div>
+          <div class="proj-arrow" aria-hidden="true"><svg width="24" height="16" viewBox="0 0 24 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M0 8H22M22 8L15 1M22 8L15 15" stroke="#E8186D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        </a>
+        <a class="proj-row" href="https://github.com/serenaesteve/spower" target="_blank" rel="noopener">
+          <div class="proj-num">26</div>
+          <div class="proj-body">
+            <div class="proj-name">SPower</div>
+            <div class="proj-desc">Editor de presentaciones en el navegador: diapositivas con diseños de portada, viñetas, cita o imagen, colores y fondos propios, modo presentación y exportación a PDF y JSON.</div>
+            <div class="proj-tags2"><span class="ptag">HTML</span><span class="ptag">CSS</span><span class="ptag">JavaScript</span></div>
+          </div>
+          <div class="proj-arrow" aria-hidden="true"><svg width="24" height="16" viewBox="0 0 24 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M0 8H22M22 8L15 1M22 8L15 15" stroke="#E8186D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        </a>
+        <a class="proj-row" href="https://github.com/serenaesteve/Rag-Serena-" target="_blank" rel="noopener">
+          <div class="proj-num">27</div>
+          <div class="proj-body">
+            <div class="proj-name">RAG Serena</div>
+            <div class="proj-desc">Chat con tus documentos: subes PDF, se indexan en ChromaDB y Llama 3 en local responde con lo que dicen. Con cuentas e historial por documento.</div>
+            <div class="proj-tags2"><span class="ptag">Python</span><span class="ptag">IA</span><span class="ptag">RAG</span><span class="ptag">Flask</span></div>
+          </div>
+          <div class="proj-arrow" aria-hidden="true"><svg width="24" height="16" viewBox="0 0 24 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M0 8H22M22 8L15 1M22 8L15 15" stroke="#E8186D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        </a>
+        <a class="proj-row" href="https://github.com/serenaesteve/Servicio-de-mantenimiento-y-mejora-continua-de-soluciones-de-inteligencia-artificial-implantadas." target="_blank" rel="noopener">
+          <div class="proj-num">28</div>
+          <div class="proj-body">
+            <div class="proj-name">Servicio de Mantenimiento de Soluciones IA</div>
+            <div class="proj-desc">AIMaintain: seguimiento de las soluciones de IA instaladas en clientes, con fichas de proyecto, comprobación de su estado y tickets de incidencias y mejoras.</div>
+            <div class="proj-tags2"><span class="ptag">Python</span><span class="ptag">Flask</span><span class="ptag">SQLite</span></div>
+          </div>
+          <div class="proj-arrow" aria-hidden="true"><svg width="24" height="16" viewBox="0 0 24 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M0 8H22M22 8L15 1M22 8L15 15" stroke="#E8186D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        </a>
+      </div>
+      <div class="proj-page" id="page-3">
+        <a class="proj-row" href="https://github.com/serenaesteve/Herramienta-de-organizaci-n-autom-tica-de-agendas-y-tareas-empresariales." target="_blank" rel="noopener">
+          <div class="proj-num">29</div>
+          <div class="proj-body">
+            <div class="proj-name">Organización Automática de Agendas y Tareas</div>
+            <div class="proj-desc">AgendaAI: tareas y calendario de eventos con un asistente de Llama 3 en local que ayuda a organizar el trabajo.</div>
+            <div class="proj-tags2"><span class="ptag">Python</span><span class="ptag">Flask</span><span class="ptag">IA</span><span class="ptag">Ollama</span></div>
+          </div>
+          <div class="proj-arrow" aria-hidden="true"><svg width="24" height="16" viewBox="0 0 24 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M0 8H22M22 8L15 1M22 8L15 15" stroke="#E8186D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        </a>
+        <a class="proj-row" href="https://github.com/serenaesteve/Sistema-de-automatizaci-n-de-procesos-de-atenci-n-postventa." target="_blank" rel="noopener">
+          <div class="proj-num">30</div>
+          <div class="proj-body">
+            <div class="proj-name">Sistema de Automatización de Atención Postventa</div>
+            <div class="proj-desc">PostVenta: tickets de soporte y pedidos con respuestas sugeridas por Llama 3, chat con el cliente, agentes e informes con gráficas.</div>
+            <div class="proj-tags2"><span class="ptag">Python</span><span class="ptag">Flask</span><span class="ptag">IA</span><span class="ptag">Automatización</span></div>
+          </div>
+          <div class="proj-arrow" aria-hidden="true"><svg width="24" height="16" viewBox="0 0 24 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M0 8H22M22 8L15 1M22 8L15 15" stroke="#E8186D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        </a>
+        <a class="proj-row" href="https://github.com/serenaesteve/Plataforma-de-integraci-n-de-datos-procedentes-de-distintos-programas-empresariales-existentes." target="_blank" rel="noopener">
+          <div class="proj-num">31</div>
+          <div class="proj-body">
+            <div class="proj-name">Plataforma de Integración de Datos Empresariales</div>
+            <div class="proj-desc">DataBridge: reúne en un solo panel los datos de ERP, CRM, RR. HH. y tienda online (facturas, pedidos, clientes, ventas, empleados y productos) a través de una API propia, con resúmenes de Llama 3.</div>
+            <div class="proj-tags2"><span class="ptag">Python</span><span class="ptag">Flask</span><span class="ptag">SQLite</span><span class="ptag">IA</span></div>
+          </div>
+          <div class="proj-arrow" aria-hidden="true"><svg width="24" height="16" viewBox="0 0 24 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M0 8H22M22 8L15 1M22 8L15 15" stroke="#E8186D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        </a>
+        <a class="proj-row" href="https://github.com/serenaesteve/-Sistema-de-implantaci-n-progresiva-de-IA-adaptado-al-crecimiento-de-la-empresa." target="_blank" rel="noopener">
+          <div class="proj-num">32</div>
+          <div class="proj-body">
+            <div class="proj-name">Sistema de Implantación Progresiva de IA</div>
+            <div class="proj-desc">AI Adoption System: cada empresa activa módulos de IA de un catálogo según su tamaño, sigue sus métricas y exporta un informe en PDF. Con panel de administración.</div>
+            <div class="proj-tags2"><span class="ptag">Python</span><span class="ptag">Flask</span><span class="ptag">PDF</span></div>
+          </div>
+          <div class="proj-arrow" aria-hidden="true"><svg width="24" height="16" viewBox="0 0 24 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M0 8H22M22 8L15 1M22 8L15 15" stroke="#E8186D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        </a>
+        <a class="proj-row" href="https://github.com/serenaesteve/-Servicio-de-auditor-a-tecnol-gica-y-diagn-stico-de-madurez-digital-empresarial." target="_blank" rel="noopener">
+          <div class="proj-num">33</div>
+          <div class="proj-body">
+            <div class="proj-name">Servicio de Auditoría Tecnológica Empresarial</div>
+            <div class="proj-desc">DigiAudit: cuestionario de madurez digital para empresas que puntúa cada área y da una nota global, con el historial de auditorías de cada empresa.</div>
+            <div class="proj-tags2"><span class="ptag">Python</span><span class="ptag">Flask</span><span class="ptag">SQLite</span></div>
+          </div>
+          <div class="proj-arrow" aria-hidden="true"><svg width="24" height="16" viewBox="0 0 24 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M0 8H22M22 8L15 1M22 8L15 15" stroke="#E8186D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        </a>
+        <a class="proj-row" href="https://github.com/serenaesteve/Noir-Detective-" target="_blank" rel="noopener">
+          <div class="proj-num">34</div>
+          <div class="proj-body">
+            <div class="proj-name">Noir Detective</div>
+            <div class="proj-desc">Juego multijugador en tiempo real (Socket.IO): un detective interroga a los sospechosos de un robo en el Café Noir, a los que da vida Llama 3.</div>
+            <div class="proj-tags2"><span class="ptag">Python</span><span class="ptag">IA</span><span class="ptag">Juego</span></div>
+          </div>
+          <div class="proj-arrow" aria-hidden="true"><svg width="24" height="16" viewBox="0 0 24 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M0 8H22M22 8L15 1M22 8L15 15" stroke="#E8186D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        </a>
+        <a class="proj-row" href="https://github.com/serenaesteve/Plataforma-de-digitalizaci-n-accesible-para-peque-as-empresas-con-implantaci-n-r-pida-y-bajo-coste." target="_blank" rel="noopener">
+          <div class="proj-num">35</div>
+          <div class="proj-body">
+            <div class="proj-name">Plataforma de Digitalización para Pequeñas Empresas</div>
+            <div class="proj-desc">BizCore: gestión para pequeñas empresas con clientes, productos y facturas, y un chat con Llama 3 para resolver dudas.</div>
+            <div class="proj-tags2"><span class="ptag">Python</span><span class="ptag">Flask</span><span class="ptag">IA</span></div>
+          </div>
+          <div class="proj-arrow" aria-hidden="true"><svg width="24" height="16" viewBox="0 0 24 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M0 8H22M22 8L15 1M22 8L15 15" stroke="#E8186D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        </a>
+        <a class="proj-row" href="https://github.com/serenaesteve/Sistema-de-apoyo-a-la-gesti-n-comercial-que-sugiera-acciones-de-seguimiento-con-clientes." target="_blank" rel="noopener">
+          <div class="proj-num">36</div>
+          <div class="proj-body">
+            <div class="proj-name">Sistema de Apoyo a la Gestión Comercial</div>
+            <div class="proj-desc">CRMpro: clientes, interacciones y seguimientos, con las próximas acciones que sugiere Llama 3 a partir del historial de cada cliente.</div>
+            <div class="proj-tags2"><span class="ptag">Python</span><span class="ptag">IA</span><span class="ptag">SQLite</span></div>
+          </div>
+          <div class="proj-arrow" aria-hidden="true"><svg width="24" height="16" viewBox="0 0 24 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M0 8H22M22 8L15 1M22 8L15 15" stroke="#E8186D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        </a>
+        <a class="proj-row" href="https://github.com/serenaesteve/Herramienta-de-generaci-n-autom-tica-de-contenidos-comerciales-o-comunicaciones-corporativas." target="_blank" rel="noopener">
+          <div class="proj-num">37</div>
+          <div class="proj-body">
+            <div class="proj-name">Generación Automática de Contenidos Corporativos</div>
+            <div class="proj-desc">Herramienta de generación automática de contenidos comerciales y comunicaciones corporativas con IA.</div>
+            <div class="proj-tags2"><span class="ptag">Python</span><span class="ptag">IA</span><span class="ptag">Automatización</span></div>
+          </div>
+          <div class="proj-arrow" aria-hidden="true"><svg width="24" height="16" viewBox="0 0 24 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M0 8H22M22 8L15 1M22 8L15 15" stroke="#E8186D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        </a>
+        <a class="proj-row" href="https://github.com/serenaesteve/Plataforma-de-control-y-an-lisis-de-productividad-interna." target="_blank" rel="noopener">
+          <div class="proj-num">38</div>
+          <div class="proj-body">
+            <div class="proj-name">Plataforma de Control y Análisis de Productividad</div>
+            <div class="proj-desc">s.productivity: tareas por equipo, registro diario de ánimo y concentración, y un análisis de la productividad hecho con Llama 3 y gráficas.</div>
+            <div class="proj-tags2"><span class="ptag">Python</span><span class="ptag">Flask</span><span class="ptag">IA</span></div>
+          </div>
+          <div class="proj-arrow" aria-hidden="true"><svg width="24" height="16" viewBox="0 0 24 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M0 8H22M22 8L15 1M22 8L15 15" stroke="#E8186D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        </a>
+      </div>
+      <div class="proj-page" id="page-4">
+        <a class="proj-row" href="https://github.com/serenaesteve/Sistema-de-automatizaci-n-de-tareas-de-recursos-humanos-como-gesti-n-de-solicitudes-de-curr-culos." target="_blank" rel="noopener">
+          <div class="proj-num">39</div>
+          <div class="proj-body">
+            <div class="proj-name">Sistema de Automatización de Recursos Humanos</div>
+            <div class="proj-desc">s.curriculums: recepción de currículos y solicitudes de RR. HH., con fases del proceso, favoritos, notas y un asistente con Llama 3.</div>
+            <div class="proj-tags2"><span class="ptag">Python</span><span class="ptag">Flask</span><span class="ptag">IA</span><span class="ptag">Automatización</span></div>
+          </div>
+          <div class="proj-arrow" aria-hidden="true"><svg width="24" height="16" viewBox="0 0 24 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M0 8H22M22 8L15 1M22 8L15 15" stroke="#E8186D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        </a>
+        <a class="proj-row" href="https://github.com/serenaesteve/Copiloto-empresarial-entrenado-con-la-documentaci-n-interna-de-la-empresa." target="_blank" rel="noopener">
+          <div class="proj-num">40</div>
+          <div class="proj-body">
+            <div class="proj-name">Copiloto Empresarial con Documentación Interna</div>
+            <div class="proj-desc">CopilotoPRO: subes la documentación interna de la empresa y los empleados preguntan a un chat con Llama 3 que responde a partir de ella.</div>
+            <div class="proj-tags2"><span class="ptag">Python</span><span class="ptag">Flask</span><span class="ptag">IA</span></div>
+          </div>
+          <div class="proj-arrow" aria-hidden="true"><svg width="24" height="16" viewBox="0 0 24 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M0 8H22M22 8L15 1M22 8L15 15" stroke="#E8186D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        </a>
+        <a class="proj-row" href="https://github.com/serenaesteve/Herramienta-de-apoyo-a-la-toma-de-decisiones-basada-en-an-lisis-autom-tico-de-datos-hist-ricos." target="_blank" rel="noopener">
+          <div class="proj-num">41</div>
+          <div class="proj-body">
+            <div class="proj-name">Herramienta de Apoyo a la Toma de Decisiones</div>
+            <div class="proj-desc">DECIDE AI: panel que analiza datos históricos de ventas (KPI, ingresos mensuales, anomalías, previsión y comparativas) y da recomendaciones con IA en local.</div>
+            <div class="proj-tags2"><span class="ptag">Python</span><span class="ptag">IA</span><span class="ptag">Datos</span></div>
+          </div>
+          <div class="proj-arrow" aria-hidden="true"><svg width="24" height="16" viewBox="0 0 24 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M0 8H22M22 8L15 1M22 8L15 15" stroke="#E8186D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        </a>
+        <a class="proj-row" href="https://github.com/serenaesteve/Sistema-de-an-lisis-de-satisfacci-n-del-cliente-mediante-procesamiento-de-opiniones-" target="_blank" rel="noopener">
+          <div class="proj-num">42</div>
+          <div class="proj-body">
+            <div class="proj-name">Sistema de Análisis de Satisfacción del Cliente</div>
+            <div class="proj-desc">s.satisfy: recoge opiniones de clientes y Llama 3 las puntúa y clasifica por sentimiento; el panel muestra los resultados con gráficas.</div>
+            <div class="proj-tags2"><span class="ptag">Python</span><span class="ptag">IA</span><span class="ptag">NLP</span></div>
+          </div>
+          <div class="proj-arrow" aria-hidden="true"><svg width="24" height="16" viewBox="0 0 24 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M0 8H22M22 8L15 1M22 8L15 15" stroke="#E8186D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        </a>
+        <a class="proj-row" href="https://github.com/serenaesteve/Asistente-para-generaci-n-autom-tica-de-informes-empresariales-peri-dicos." target="_blank" rel="noopener">
+          <div class="proj-num">43</div>
+          <div class="proj-body">
+            <div class="proj-name">Asistente para Generación de Informes Empresariales</div>
+            <div class="proj-desc">s.reports: sube un Excel con los datos de la empresa y Llama 3 redacta un informe ejecutivo con gráficas, que se descarga en PDF.</div>
+            <div class="proj-tags2"><span class="ptag">Python</span><span class="ptag">IA</span><span class="ptag">Automatización</span></div>
+          </div>
+          <div class="proj-arrow" aria-hidden="true"><svg width="24" height="16" viewBox="0 0 24 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M0 8H22M22 8L15 1M22 8L15 15" stroke="#E8186D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        </a>
+        <a class="proj-row" href="https://github.com/serenaesteve/Plataforma-de-digitalizaci-n-y-organizaci-n-centralizada-de-documentos-empresariales." target="_blank" rel="noopener">
+          <div class="proj-num">44</div>
+          <div class="proj-body">
+            <div class="proj-name">Plataforma de Digitalización de Documentos</div>
+            <div class="proj-desc">DocVault: gestión documental con carpetas y usuarios. Lee el texto de PDF e imágenes con OCR (Tesseract) y Llama 3 hace un resumen de cada documento.</div>
+            <div class="proj-tags2"><span class="ptag">Python</span><span class="ptag">Flask</span><span class="ptag">IA</span><span class="ptag">PDF</span></div>
+          </div>
+          <div class="proj-arrow" aria-hidden="true"><svg width="24" height="16" viewBox="0 0 24 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M0 8H22M22 8L15 1M22 8L15 15" stroke="#E8186D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        </a>
+        <a class="proj-row" href="https://github.com/serenaesteve/Automatizaci-n-de-procesos-administrativos-repetitivos-mediante-flujos-de-trabajo-digitales." target="_blank" rel="noopener">
+          <div class="proj-num">45</div>
+          <div class="proj-body">
+            <div class="proj-name">Automatización de Procesos Administrativos</div>
+            <div class="proj-desc">email.automation: campañas de correo personalizadas con el nombre de cada contacto, a partir de una lista importada de Excel y enviadas por SMTP.</div>
+            <div class="proj-tags2"><span class="ptag">Python</span><span class="ptag">Flask</span><span class="ptag">Automatización</span></div>
+          </div>
+          <div class="proj-arrow" aria-hidden="true"><svg width="24" height="16" viewBox="0 0 24 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M0 8H22M22 8L15 1M22 8L15 15" stroke="#E8186D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        </a>
+        <a class="proj-row" href="https://github.com/serenaesteve/Asistente-whatsapp" target="_blank" rel="noopener">
+          <div class="proj-num">46</div>
+          <div class="proj-body">
+            <div class="proj-name">Asistente WhatsApp</div>
+            <div class="proj-desc">WA·BOT: responde por WhatsApp (webhook) con una base de preguntas frecuentes que se edita desde un panel, con registro de conversaciones y estadísticas.</div>
+            <div class="proj-tags2"><span class="ptag">Python</span><span class="ptag">Flask</span><span class="ptag">WhatsApp</span><span class="ptag">Automatización</span></div>
+          </div>
+          <div class="proj-arrow" aria-hidden="true"><svg width="24" height="16" viewBox="0 0 24 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M0 8H22M22 8L15 1M22 8L15 15" stroke="#E8186D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        </a>
+        <a class="proj-row" href="https://github.com/serenaesteve/ilove-pdf" target="_blank" rel="noopener">
+          <div class="proj-num">47</div>
+          <div class="proj-body">
+            <div class="proj-name">iLove PDF</div>
+            <div class="proj-desc">s.pdf: herramientas PDF en la web al estilo de iLovePDF: unir, dividir, comprimir, rotar y proteger, y convertir entre PDF, Word y JPG.</div>
+            <div class="proj-tags2"><span class="ptag">Python</span><span class="ptag">Flask</span><span class="ptag">PDF</span></div>
+          </div>
+          <div class="proj-arrow" aria-hidden="true"><svg width="24" height="16" viewBox="0 0 24 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M0 8H22M22 8L15 1M22 8L15 15" stroke="#E8186D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        </a>
+        <a class="proj-row" href="https://github.com/serenaesteve/Sistema-inteligente-de-seguimiento-de-oportunidades-comerciales-y-generaci-n-de-alertas-de-negocio." target="_blank" rel="noopener">
+          <div class="proj-num">48</div>
+          <div class="proj-body">
+            <div class="proj-name">Seguimiento Inteligente de Oportunidades Comerciales</div>
+            <div class="proj-desc">s.pipeline: oportunidades de venta con actividades, alertas de negocio y un análisis de Llama 3 para cada una, con gráficas.</div>
+            <div class="proj-tags2"><span class="ptag">Python</span><span class="ptag">IA</span><span class="ptag">SQLite</span><span class="ptag">Automatización</span></div>
+          </div>
+          <div class="proj-arrow" aria-hidden="true"><svg width="24" height="16" viewBox="0 0 24 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M0 8H22M22 8L15 1M22 8L15 15" stroke="#E8186D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        </a>
+      </div>
+      <div class="proj-page" id="page-5">
+        <a class="proj-row" href="https://github.com/serenaesteve/Herramienta-de-segmentaci-n-autom-tica-de-clientes-seg-n-comportamiento-de-compra" target="_blank" rel="noopener">
+          <div class="proj-num">49</div>
+          <div class="proj-body">
+            <div class="proj-name">Segmentación Automática de Clientes</div>
+            <div class="proj-desc">SegmentAI: clasifica a tus clientes con el modelo RFM (recencia, frecuencia y gasto), con importación y exportación de datos y gráficas por segmento.</div>
+            <div class="proj-tags2"><span class="ptag">Python</span><span class="ptag">Datos</span><span class="ptag">SQLite</span></div>
+          </div>
+          <div class="proj-arrow" aria-hidden="true"><svg width="24" height="16" viewBox="0 0 24 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M0 8H22M22 8L15 1M22 8L15 15" stroke="#E8186D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        </a>
+        <a class="proj-row" href="https://github.com/serenaesteve/-Sistema-predictivo-b-sico-para-estimaci-n-de-demanda-o-previsi-n-de-ventas-futuras." target="_blank" rel="noopener">
+          <div class="proj-num">50</div>
+          <div class="proj-body">
+            <div class="proj-name">Sistema Predictivo de Demanda y Ventas</div>
+            <div class="proj-desc">s.forecast: registras productos y ventas y prevé la demanda de los próximos meses con regresión lineal, con gráficas y ayuda de Llama 3.</div>
+            <div class="proj-tags2"><span class="ptag">Python</span><span class="ptag">IA</span><span class="ptag">Datos</span></div>
+          </div>
+          <div class="proj-arrow" aria-hidden="true"><svg width="24" height="16" viewBox="0 0 24 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M0 8H22M22 8L15 1M22 8L15 15" stroke="#E8186D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        </a>
+        <a class="proj-row" href="https://github.com/serenaesteve/Panel-de-control-empresarial-con-indicadores-clave-de-rendimiento-generados-autom-ticamente-" target="_blank" rel="noopener">
+          <div class="proj-num">51</div>
+          <div class="proj-body">
+            <div class="proj-name">Panel de Control Empresarial con KPIs</div>
+            <div class="proj-desc">Panel de empresa que calcula los KPI a partir de un Excel que importas (con plantilla para descargar), con analíticas, objetivos y perfil de usuario.</div>
+            <div class="proj-tags2"><span class="ptag">Python</span><span class="ptag">Datos</span><span class="ptag">SQLite</span></div>
+          </div>
+          <div class="proj-arrow" aria-hidden="true"><svg width="24" height="16" viewBox="0 0 24 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M0 8H22M22 8L15 1M22 8L15 15" stroke="#E8186D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        </a>
+        <a class="proj-row" href="https://github.com/serenaesteve/Plataforma-de-an-lisis-de-ventas-que-genera-informes-autom-ticos-y-detecte-tendencias-comerciales." target="_blank" rel="noopener">
+          <div class="proj-num">52</div>
+          <div class="proj-body">
+            <div class="proj-name">Plataforma de Análisis de Ventas</div>
+            <div class="proj-desc">Plataforma que genera informes automáticos y detecta tendencias comerciales a partir de datos de ventas.</div>
+            <div class="proj-tags2"><span class="ptag">Python</span><span class="ptag">IA</span><span class="ptag">SQL</span><span class="ptag">Automatización</span></div>
+          </div>
+          <div class="proj-arrow" aria-hidden="true"><svg width="24" height="16" viewBox="0 0 24 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M0 8H22M22 8L15 1M22 8L15 15" stroke="#E8186D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        </a>
+        <a class="proj-row" href="https://github.com/serenaesteve/Sistema-de-respuesta-autom-tica-a-consultas-frecuentes-de-clientes" target="_blank" rel="noopener">
+          <div class="proj-num">53</div>
+          <div class="proj-body">
+            <div class="proj-name">Sistema de Respuesta Automática a Consultas</div>
+            <div class="proj-desc">ReplyBot: cada empresa carga sus preguntas frecuentes por categorías y un chat público responde a sus clientes con Llama 3, con historial de conversaciones.</div>
+            <div class="proj-tags2"><span class="ptag">Python</span><span class="ptag">IA</span><span class="ptag">Automatización</span></div>
+          </div>
+          <div class="proj-arrow" aria-hidden="true"><svg width="24" height="16" viewBox="0 0 24 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M0 8H22M22 8L15 1M22 8L15 15" stroke="#E8186D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        </a>
+        <a class="proj-row" href="https://github.com/serenaesteve/Chatbot-de-atenci-n-al-cliente-integrado-en-la-p-gina-web" target="_blank" rel="noopener">
+          <div class="proj-num">54</div>
+          <div class="proj-body">
+            <div class="proj-name">Chatbot de Atención al Cliente</div>
+            <div class="proj-desc">s.chat: chatbot de atención al cliente con Llama 3 para la web y WhatsApp, con canales, conversaciones y estadísticas en un panel.</div>
+            <div class="proj-tags2"><span class="ptag">Python</span><span class="ptag">IA</span><span class="ptag">WhatsApp</span><span class="ptag">JavaScript</span></div>
+          </div>
+          <div class="proj-arrow" aria-hidden="true"><svg width="24" height="16" viewBox="0 0 24 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M0 8H22M22 8L15 1M22 8L15 15" stroke="#E8186D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        </a>
+        <a class="proj-row" href="https://github.com/serenaesteve/Asistente-virtual-interno-para-empleados-que-permita-consultar-procedimientos" target="_blank" rel="noopener">
+          <div class="proj-num">55</div>
+          <div class="proj-body">
+            <div class="proj-name">Asistente Virtual Interno para Empleados</div>
+            <div class="proj-desc">Asistente virtual con IA para que los empleados puedan consultar procedimientos internos de forma rápida y sencilla.</div>
+            <div class="proj-tags2"><span class="ptag">Python</span><span class="ptag">IA</span><span class="ptag">Flask</span></div>
+          </div>
+          <div class="proj-arrow" aria-hidden="true"><svg width="24" height="16" viewBox="0 0 24 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M0 8H22M22 8L15 1M22 8L15 15" stroke="#E8186D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        </a>
+        <a class="proj-row" href="https://github.com/serenaesteve/Herramienta-de-extracci-n-autom-tica-de-datos-" target="_blank" rel="noopener">
+          <div class="proj-num">56</div>
+          <div class="proj-body">
+            <div class="proj-name">Herramienta de Extracción Automática de Datos</div>
+            <div class="proj-desc">DocExtract: saca los datos de facturas, contratos, albaranes, tickets o nóminas en PDF o imagen con OCR y Llama 3 en local, sin mandarlos a la nube, y los exporta.</div>
+            <div class="proj-tags2"><span class="ptag">Python</span><span class="ptag">IA</span><span class="ptag">PDF</span><span class="ptag">Automatización</span></div>
+          </div>
+          <div class="proj-arrow" aria-hidden="true"><svg width="24" height="16" viewBox="0 0 24 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M0 8H22M22 8L15 1M22 8L15 15" stroke="#E8186D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        </a>
+        <a class="proj-row" href="https://github.com/serenaesteve/Plataforma-de-clasificaci-n-documental-inteligente" target="_blank" rel="noopener">
+          <div class="proj-num">57</div>
+          <div class="proj-body">
+            <div class="proj-name">Plataforma de Clasificación Documental</div>
+            <div class="proj-desc">DocSort: subes documentos y los clasifica solo como contrato, factura, albarán o administrativo según su nombre, con búsqueda, descarga y recuperación de contraseña.</div>
+            <div class="proj-tags2"><span class="ptag">Python</span><span class="ptag">Flask</span><span class="ptag">Automatización</span></div>
+          </div>
+          <div class="proj-arrow" aria-hidden="true"><svg width="24" height="16" viewBox="0 0 24 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M0 8H22M22 8L15 1M22 8L15 15" stroke="#E8186D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        </a>
+        <a class="proj-row" href="https://serenaesteve.github.io/Generador-autom-tico-de-presupuestos-y-facturas/" target="_blank" rel="noopener">
+          <div class="proj-num">58</div>
+          <div class="proj-body">
+            <div class="proj-name">Generador de Presupuestos y Facturas</div>
+            <div class="proj-desc">Aplicación web para generar automáticamente presupuestos y facturas de forma rápida y profesional.</div>
+            <div class="proj-tags2"><span class="ptag">HTML</span><span class="ptag">CSS</span><span class="ptag">JavaScript</span></div>
+          </div>
+          <div class="proj-arrow" aria-hidden="true"><svg width="24" height="16" viewBox="0 0 24 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M0 8H22M22 8L15 1M22 8L15 15" stroke="#E8186D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        </a>
+      </div>
+      <div class="proj-page" id="page-6">
+        <a class="proj-row" href="https://github.com/serenaesteve/Sistema-de-automatizaci-n-de-gesti-n-de-correos-electr-nicos" target="_blank" rel="noopener">
+          <div class="proj-num">59</div>
+          <div class="proj-body">
+            <div class="proj-name">Sistema de Automatización de Correos</div>
+            <div class="proj-desc">Sistema automatizado de gestión de correos electrónicos. Lectura, clasificación y respuesta automática de emails.</div>
+            <div class="proj-tags2"><span class="ptag">Python</span><span class="ptag">IMAP</span><span class="ptag">Automatización</span></div>
+          </div>
+          <div class="proj-arrow" aria-hidden="true"><svg width="24" height="16" viewBox="0 0 24 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M0 8H22M22 8L15 1M22 8L15 15" stroke="#E8186D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        </a>
+        <a class="proj-row" href="https://github.com/serenaesteve/Web-portafolios" target="_blank" rel="noopener">
+          <div class="proj-num">60</div>
+          <div class="proj-body">
+            <div class="proj-name">Web Portafolios</div>
+            <div class="proj-desc">Aplicación web con Flask y SQLite para gestionar y mostrar portafolios profesionales. Backend completo en Python.</div>
+            <div class="proj-tags2"><span class="ptag">Python</span><span class="ptag">Flask</span><span class="ptag">SQLite</span><span class="ptag">HTML/CSS</span></div>
+          </div>
+          <div class="proj-arrow" aria-hidden="true"><svg width="24" height="16" viewBox="0 0 24 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M0 8H22M22 8L15 1M22 8L15 15" stroke="#E8186D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        </a>
+        <a class="proj-row" href="https://github.com/serenaesteve/articulosblogconia" target="_blank" rel="noopener">
+          <div class="proj-num">61</div>
+          <div class="proj-body">
+            <div class="proj-name">Blog Conia · Artículos</div>
+            <div class="proj-desc">Script en Python que convierte apuntes en Markdown en artículos de blog: Llama 3 redacta uno por cada apartado y se guardan en SQLite.</div>
+            <div class="proj-tags2"><span class="ptag">Python</span><span class="ptag">IA</span><span class="ptag">SQLite</span></div>
+          </div>
+          <div class="proj-arrow" aria-hidden="true"><svg width="24" height="16" viewBox="0 0 24 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M0 8H22M22 8L15 1M22 8L15 15" stroke="#E8186D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        </a>
+        <a class="proj-row" href="https://github.com/serenaesteve/webcursoiamejorada" target="_blank" rel="noopener">
+          <div class="proj-num">62</div>
+          <div class="proj-body">
+            <div class="proj-name">Landing Curso IA</div>
+            <div class="proj-desc">Landing de un curso de IA en directo con los textos y el SEO en un JSON que se edita desde un panel con inicio de sesión.</div>
+            <div class="proj-tags2"><span class="ptag">PHP</span><span class="ptag">HTML</span><span class="ptag">SEO</span></div>
+          </div>
+          <div class="proj-arrow" aria-hidden="true"><svg width="24" height="16" viewBox="0 0 24 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M0 8H22M22 8L15 1M22 8L15 15" stroke="#E8186D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        </a>
+        <a class="proj-row" href="https://github.com/serenaesteve/getypost-panelthais" target="_blank" rel="noopener">
+          <div class="proj-num">63</div>
+          <div class="proj-body">
+            <div class="proj-name">Panel Admin · Getypost Thais</div>
+            <div class="proj-desc">Panel en PHP para ver y editar las tablas de la base de datos de la web de Thais Esteve.</div>
+            <div class="proj-tags2"><span class="ptag">PHP</span><span class="ptag">SQL</span></div>
+          </div>
+          <div class="proj-arrow" aria-hidden="true"><svg width="24" height="16" viewBox="0 0 24 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M0 8H22M22 8L15 1M22 8L15 15" stroke="#E8186D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        </a>
+        <a class="proj-row" href="https://github.com/serenaesteve/posicionamientoseo" target="_blank" rel="noopener">
+          <div class="proj-num">64</div>
+          <div class="proj-body">
+            <div class="proj-name">Posicionamiento SEO</div>
+            <div class="proj-desc">Tienda de juguetes recortables en PHP con SEO en cada página (título, descripción, canónica y robots), carrito, buscador y panel de administración.</div>
+            <div class="proj-tags2"><span class="ptag">PHP</span><span class="ptag">SEO</span><span class="ptag">SQLite</span></div>
+          </div>
+          <div class="proj-arrow" aria-hidden="true"><svg width="24" height="16" viewBox="0 0 24 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M0 8H22M22 8L15 1M22 8L15 15" stroke="#E8186D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        </a>
+        <a class="proj-row" href="https://github.com/serenaesteve/scrapearweb" target="_blank" rel="noopener">
+          <div class="proj-num">65</div>
+          <div class="proj-body">
+            <div class="proj-name">Web Scraper</div>
+            <div class="proj-desc">Scraper en Python que recorre las fichas de perros de una protectora y guarda los datos en CSV y JSON, organizado en módulos de descarga, análisis y guardado.</div>
+            <div class="proj-tags2"><span class="ptag">Python</span><span class="ptag">Scraping</span><span class="ptag">JSON</span></div>
+          </div>
+          <div class="proj-arrow" aria-hidden="true"><svg width="24" height="16" viewBox="0 0 24 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M0 8H22M22 8L15 1M22 8L15 15" stroke="#E8186D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        </a>
+        <a class="proj-row" href="https://github.com/serenaesteve/paneladministraciontiendajuguetes" target="_blank" rel="noopener">
+          <div class="proj-num">66</div>
+          <div class="proj-body">
+            <div class="proj-name">Tienda de Juguetes</div>
+            <div class="proj-desc">Tienda de juguetes recortables en PHP con catálogo por categorías, buscador, carrito y panel de administración de productos.</div>
+            <div class="proj-tags2"><span class="ptag">PHP</span><span class="ptag">SQLite</span><span class="ptag">HTML</span></div>
+          </div>
+          <div class="proj-arrow" aria-hidden="true"><svg width="24" height="16" viewBox="0 0 24 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M0 8H22M22 8L15 1M22 8L15 15" stroke="#E8186D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        </a>
+        <a class="proj-row" href="https://github.com/serenaesteve/tiendajuguetesmejorada" target="_blank" rel="noopener">
+          <div class="proj-num">67</div>
+          <div class="proj-body">
+            <div class="proj-name">Tienda Juguetes Mejorada</div>
+            <div class="proj-desc">Versión rediseñada del escaparate de la tienda de juguetes recortables: portada, categorías, ficha de producto, buscador y carrito.</div>
+            <div class="proj-tags2"><span class="ptag">PHP</span><span class="ptag">CSS</span></div>
+          </div>
+          <div class="proj-arrow" aria-hidden="true"><svg width="24" height="16" viewBox="0 0 24 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M0 8H22M22 8L15 1M22 8L15 15" stroke="#E8186D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        </a>
+        <a class="proj-row" href="https://github.com/serenaesteve/paneldecontrolpetshop" target="_blank" rel="noopener">
+          <div class="proj-num">68</div>
+          <div class="proj-body">
+            <div class="proj-name">Panel de Control Pet Shop</div>
+            <div class="proj-desc">Tienda de productos para mascotas en PHP con catálogo, carrito y compra, y un panel de administración para crear, editar y borrar productos.</div>
+            <div class="proj-tags2"><span class="ptag">PHP</span><span class="ptag">SQL</span></div>
+          </div>
+          <div class="proj-arrow" aria-hidden="true"><svg width="24" height="16" viewBox="0 0 24 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M0 8H22M22 8L15 1M22 8L15 15" stroke="#E8186D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        </a>
+      </div>
+      <div class="proj-page" id="page-7">
+        <a class="proj-row" href="https://github.com/serenaesteve/petshop" target="_blank" rel="noopener">
+          <div class="proj-num">69</div>
+          <div class="proj-body">
+            <div class="proj-name">Pet Shop</div>
+            <div class="proj-desc">Tienda online de productos para mascotas en PHP: catálogo, ficha de producto, carrito y proceso de compra.</div>
+            <div class="proj-tags2"><span class="ptag">PHP</span><span class="ptag">SQL</span><span class="ptag">CSS</span></div>
+          </div>
+          <div class="proj-arrow" aria-hidden="true"><svg width="24" height="16" viewBox="0 0 24 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M0 8H22M22 8L15 1M22 8L15 15" stroke="#E8186D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        </a>
+        <a class="proj-row" href="https://github.com/serenaesteve/entrenaria" target="_blank" rel="noopener">
           <div class="proj-num">70</div>
           <div class="proj-body">
-            <div class="proj-name">SGT — Super GT</div>
-            <div class="proj-desc">Juego de coches deportivos en 3D desarrollado desde cero.</div>
-            <div class="proj-tags2"><span class="ptag">Three.js</span><span class="ptag">JavaScript</span><span class="ptag">3D</span></div>
+            <div class="proj-name">Entrenaria</div>
+            <div class="proj-desc">Chat que responde con una base propia de preguntas y respuestas y con un modelo Qwen 2.5 pequeño ajustado con esos datos. Servidor en Flask, modo estricto que dice «no lo sé» y opción de añadir respuestas nuevas.</div>
+            <div class="proj-tags2"><span class="ptag">Python</span><span class="ptag">IA</span><span class="ptag">Flask</span><span class="ptag">JS</span></div>
+          </div>
+          <div class="proj-arrow" aria-hidden="true"><svg width="24" height="16" viewBox="0 0 24 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M0 8H22M22 8L15 1M22 8L15 15" stroke="#E8186D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        </a>
+        <a class="proj-row" href="https://github.com/serenaesteve/webconpanelcontrol" target="_blank" rel="noopener">
+          <div class="proj-num">71</div>
+          <div class="proj-body">
+            <div class="proj-name">Web con Panel de Control</div>
+            <div class="proj-desc">Web en PHP y MySQL con artículos en Markdown y un escritorio de administración con inicio de sesión.</div>
+            <div class="proj-tags2"><span class="ptag">PHP</span><span class="ptag">MySQL</span></div>
+          </div>
+          <div class="proj-arrow" aria-hidden="true"><svg width="24" height="16" viewBox="0 0 24 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M0 8H22M22 8L15 1M22 8L15 15" stroke="#E8186D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        </a>
+        <a class="proj-row" href="https://github.com/serenaesteve/Tailwind" target="_blank" rel="noopener">
+          <div class="proj-num">72</div>
+          <div class="proj-body">
+            <div class="proj-name">Tailwind CSS</div>
+            <div class="proj-desc">Panel de administración en PHP con inicio de sesión y secciones de clientes, pedidos, productos y almacén, maquetado con clases de utilidad al estilo de Tailwind.</div>
+            <div class="proj-tags2"><span class="ptag">PHP</span><span class="ptag">Tailwind</span><span class="ptag">HTML</span></div>
+          </div>
+          <div class="proj-arrow" aria-hidden="true"><svg width="24" height="16" viewBox="0 0 24 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M0 8H22M22 8L15 1M22 8L15 15" stroke="#E8186D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        </a>
+        <a class="proj-row" href="https://github.com/serenaesteve/pug" target="_blank" rel="noopener">
+          <div class="proj-num">73</div>
+          <div class="proj-body">
+            <div class="proj-name">Pug · Templating</div>
+            <div class="proj-desc">JVpug: motor de plantillas en PHP al estilo de Pug, que convierte una sintaxis con sangría y variables en HTML.</div>
+            <div class="proj-tags2"><span class="ptag">PHP</span><span class="ptag">Pug</span><span class="ptag">HTML</span></div>
+          </div>
+          <div class="proj-arrow" aria-hidden="true"><svg width="24" height="16" viewBox="0 0 24 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M0 8H22M22 8L15 1M22 8L15 15" stroke="#E8186D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        </a>
+        <a class="proj-row" href="https://github.com/serenaesteve/logos" target="_blank" rel="noopener">
+          <div class="proj-num">74</div>
+          <div class="proj-body">
+            <div class="proj-name">Logos</div>
+            <div class="proj-desc">Página del lenguaje de programación Logos en 11 idiomas, con un motor de traducción en PHP que lee los textos de un CSV.</div>
+            <div class="proj-tags2"><span class="ptag">PHP</span><span class="ptag">CSS</span></div>
+          </div>
+          <div class="proj-arrow" aria-hidden="true"><svg width="24" height="16" viewBox="0 0 24 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M0 8H22M22 8L15 1M22 8L15 15" stroke="#E8186D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        </a>
+        <a class="proj-row" href="https://github.com/serenaesteve/iainicial" target="_blank" rel="noopener">
+          <div class="proj-num">75</div>
+          <div class="proj-body">
+            <div class="proj-name">IA Inicial</div>
+            <div class="proj-desc">Microchat en PHP sobre animales que responde con Llama 3 en local mediante Ollama.</div>
+            <div class="proj-tags2"><span class="ptag">PHP</span><span class="ptag">IA</span><span class="ptag">Ollama</span></div>
+          </div>
+          <div class="proj-arrow" aria-hidden="true"><svg width="24" height="16" viewBox="0 0 24 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M0 8H22M22 8L15 1M22 8L15 15" stroke="#E8186D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        </a>
+        <a class="proj-row" href="https://github.com/serenaesteve/iaparadietetica" target="_blank" rel="noopener">
+          <div class="proj-num">76</div>
+          <div class="proj-body">
+            <div class="proj-name">IA para Dietética</div>
+            <div class="proj-desc">Chat web en PHP con Llama 3 en local (Ollama) para consultas de nutrición y dietética, con varios modos de respuesta.</div>
+            <div class="proj-tags2"><span class="ptag">PHP</span><span class="ptag">IA</span><span class="ptag">Ollama</span></div>
+          </div>
+          <div class="proj-arrow" aria-hidden="true"><svg width="24" height="16" viewBox="0 0 24 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M0 8H22M22 8L15 1M22 8L15 15" stroke="#E8186D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        </a>
+        <a class="proj-row" href="https://github.com/serenaesteve/webadopciones" target="_blank" rel="noopener">
+          <div class="proj-num">77</div>
+          <div class="proj-body">
+            <div class="proj-name">Web Adopciones</div>
+            <div class="proj-desc">Web de una protectora con los animales en adopción, leídos de un XML, y una ficha para cada uno.</div>
+            <div class="proj-tags2"><span class="ptag">PHP</span><span class="ptag">XML</span></div>
+          </div>
+          <div class="proj-arrow" aria-hidden="true"><svg width="24" height="16" viewBox="0 0 24 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M0 8H22M22 8L15 1M22 8L15 15" stroke="#E8186D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        </a>
+        <a class="proj-row" href="https://github.com/serenaesteve/correoimap" target="_blank" rel="noopener">
+          <div class="proj-num">78</div>
+          <div class="proj-body">
+            <div class="proj-name">Correo IMAP</div>
+            <div class="proj-desc">Lee un buzón de correo por IMAP desde PHP y publica los mensajes como entradas de un blog.</div>
+            <div class="proj-tags2"><span class="ptag">PHP</span><span class="ptag">IMAP</span></div>
           </div>
           <div class="proj-arrow" aria-hidden="true"><svg width="24" height="16" viewBox="0 0 24 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M0 8H22M22 8L15 1M22 8L15 15" stroke="#E8186D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
         </a>
       </div>
       <div class="proj-page" id="page-8">
-        <a class="proj-row" href="https://github.com/serenaesteve/Gesti-n-de-informaci-n-almacenada-en-ficheros" target="_blank" rel="noopener">
-          <div class="proj-num">71</div>
+        <a class="proj-row" href="https://github.com/serenaesteve/crmserena" target="_blank" rel="noopener">
+          <div class="proj-num">79</div>
           <div class="proj-body">
-            <div class="proj-name">Gestión de Información en Ficheros</div>
-            <div class="proj-desc">Sistema de gestión de información almacenada en ficheros con Python.</div>
-            <div class="proj-tags2"><span class="ptag">Python</span><span class="ptag">Ficheros</span><span class="ptag">SQLite</span></div>
+            <div class="proj-name">CRM Serena</div>
+            <div class="proj-desc">CRM en PHP: formulario público para captar contactos y un panel con inicio de sesión para seguirlos por estado, en español e inglés.</div>
+            <div class="proj-tags2"><span class="ptag">PHP</span><span class="ptag">SQL</span></div>
           </div>
           <div class="proj-arrow" aria-hidden="true"><svg width="24" height="16" viewBox="0 0 24 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M0 8H22M22 8L15 1M22 8L15 15" stroke="#E8186D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
         </a>
-        <a class="proj-row" href="https://github.com/serenaesteve/serena-iu" target="_blank" rel="noopener">
-          <div class="proj-num">72</div>
+        <a class="proj-row" href="https://github.com/serenaesteve/ollamacurriculum" target="_blank" rel="noopener">
+          <div class="proj-num">80</div>
           <div class="proj-body">
-            <div class="proj-name">Serena IU</div>
-            <div class="proj-desc">Interfaz de usuario personalizada desarrollada con HTML, CSS y JavaScript.</div>
-            <div class="proj-tags2"><span class="ptag">HTML</span><span class="ptag">CSS</span><span class="ptag">JavaScript</span></div>
+            <div class="proj-name">Ollama Currículum</div>
+            <div class="proj-desc">Convierte un currículum en PDF a Markdown y lo resume con Llama 3 en local mediante Ollama.</div>
+            <div class="proj-tags2"><span class="ptag">Python</span><span class="ptag">Ollama</span><span class="ptag">IA</span><span class="ptag">PDF</span></div>
+          </div>
+          <div class="proj-arrow" aria-hidden="true"><svg width="24" height="16" viewBox="0 0 24 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M0 8H22M22 8L15 1M22 8L15 15" stroke="#E8186D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        </a>
+        <a class="proj-row" href="https://github.com/serenaesteve/descargar-im-genes-con-IA" target="_blank" rel="noopener">
+          <div class="proj-num">81</div>
+          <div class="proj-body">
+            <div class="proj-name">Descargar Imágenes con IA</div>
+            <div class="proj-desc">Genera las imágenes de la web de un producto a partir de un XML: Llama 3 escribe la descripción de cada imagen y Stable Diffusion la crea en local. Después monta la página con ellas.</div>
+            <div class="proj-tags2"><span class="ptag">Python</span><span class="ptag">IA</span><span class="ptag">Ollama</span></div>
+          </div>
+          <div class="proj-arrow" aria-hidden="true"><svg width="24" height="16" viewBox="0 0 24 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M0 8H22M22 8L15 1M22 8L15 15" stroke="#E8186D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        </a>
+        <a class="proj-row" href="https://github.com/serenaesteve/descargar-im-genes-de-internet" target="_blank" rel="noopener">
+          <div class="proj-num">82</div>
+          <div class="proj-body">
+            <div class="proj-name">Descargar Imágenes de Internet</div>
+            <div class="proj-desc">Script en Python que descarga las fotos de los perros de una protectora (requests y BeautifulSoup) y guarda un informe en JSON.</div>
+            <div class="proj-tags2"><span class="ptag">Python</span><span class="ptag">Scraping</span><span class="ptag">JSON</span></div>
+          </div>
+          <div class="proj-arrow" aria-hidden="true"><svg width="24" height="16" viewBox="0 0 24 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M0 8H22M22 8L15 1M22 8L15 15" stroke="#E8186D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        </a>
+        <a class="proj-row" href="https://github.com/serenaesteve/correothais" target="_blank" rel="noopener">
+          <div class="proj-num">83</div>
+          <div class="proj-body">
+            <div class="proj-name">Correo Thais</div>
+            <div class="proj-desc">Envío de un correo en HTML con imagen para la fotógrafa Thais Esteve, hecho con Python y SMTP.</div>
+            <div class="proj-tags2"><span class="ptag">Python</span><span class="ptag">SMTP</span></div>
+          </div>
+          <div class="proj-arrow" aria-hidden="true"><svg width="24" height="16" viewBox="0 0 24 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M0 8H22M22 8L15 1M22 8L15 15" stroke="#E8186D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        </a>
+        <a class="proj-row" href="https://github.com/serenaesteve/netflixthais" target="_blank" rel="noopener">
+          <div class="proj-num">84</div>
+          <div class="proj-body">
+            <div class="proj-name">Netflix Thais</div>
+            <div class="proj-desc">Galería de fotos estilo Netflix para la fotógrafa Thais Esteve. Navegación por secciones con thumbnails y visor.</div>
+            <div class="proj-tags2"><span class="ptag">PHP</span><span class="ptag">JSON</span></div>
+          </div>
+          <div class="proj-arrow" aria-hidden="true"><svg width="24" height="16" viewBox="0 0 24 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M0 8H22M22 8L15 1M22 8L15 15" stroke="#E8186D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        </a>
+        <a class="proj-row" href="https://serenaesteve.github.io/thais/" target="_blank" rel="noopener">
+          <div class="proj-num">85</div>
+          <div class="proj-body">
+            <div class="proj-name">Thais Esteve · Fotografía</div>
+            <div class="proj-desc">Web para fotógrafa profesional de familia y naturaleza. Galerías, redes sociales y formulario de contacto.</div>
+            <div class="proj-tags2"><span class="ptag">HTML</span><span class="ptag">CSS</span><span class="ptag">JS</span></div>
           </div>
           <div class="proj-arrow" aria-hidden="true"><svg width="24" height="16" viewBox="0 0 24 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M0 8H22M22 8L15 1M22 8L15 15" stroke="#E8186D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
         </a>
@@ -1507,11 +1729,11 @@ html[data-theme="dark"] .code-term{background:linear-gradient(180deg,rgba(255,25
       <div class="contact-left">
         <p>Estoy disponible para proyectos, colaboraciones y nuevas oportunidades. Escríbeme sin compromiso.</p>
         <div>
-          <a href="mailto:serenaestevee@gmail.com" class="contact-line"><span class="cl-lbl">Email</span><span class="cl-val">serenaestevee@gmail.com</span></a>
-          <a href="https://github.com/serenaesteve" target="_blank" rel="noopener" class="contact-line"><span class="cl-lbl">GitHub</span><span class="cl-val">github.com/serenaesteve</span></a>
-          <a href="https://www.linkedin.com/in/serena-sania-esteve-00a1aa375/" target="_blank" rel="noopener" class="contact-line"><span class="cl-lbl">LinkedIn</span><span class="cl-val">serena-sania-esteve</span></a>
-          <a href="tel:637383762" class="contact-line"><span class="cl-lbl">Teléfono</span><span class="cl-val">637 383 762</span></a>
-          <span class="contact-line"><span class="cl-lbl">Ubicación</span><span class="cl-val">Mislata, Valencia</span></span>
+          <div class="contact-row"><a href="mailto:serenaestevee@gmail.com" class="contact-line"><span class="cl-lbl"><svg class="cl-ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M4 7l8 6 8-6"/></svg>Email</span><span class="cl-val">serenaestevee@gmail.com</span></a><button class="cl-copy" type="button" data-copiar="serenaestevee@gmail.com" aria-label="Copiar el correo"><span class="cl-copy-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M15 9V6.5A2.5 2.5 0 0 0 12.5 4h-6A2.5 2.5 0 0 0 4 6.5v6A2.5 2.5 0 0 0 6.5 15H9"/></svg></span><span class="cl-copy-ok"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span></button></div>
+          <div class="contact-row"><a href="https://github.com/serenaesteve" target="_blank" rel="noopener" class="contact-line"><span class="cl-lbl"><svg class="cl-ic cl-ic--lleno" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>GitHub</span><span class="cl-val">github.com/serenaesteve<svg class="cl-sale" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 16L16 8M9 8h7v7"/></svg></span></a></div>
+          <div class="contact-row"><a href="https://www.linkedin.com/in/serena-sania-esteve-00a1aa375/" target="_blank" rel="noopener" class="contact-line"><span class="cl-lbl"><svg class="cl-ic cl-ic--lleno" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>LinkedIn</span><span class="cl-val">serena-sania-esteve<svg class="cl-sale" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 16L16 8M9 8h7v7"/></svg></span></a></div>
+          <div class="contact-row"><a href="tel:+34637383762" class="contact-line"><span class="cl-lbl"><svg class="cl-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 3.5l2.6.4 1.3 4-1.9 1.4a12 12 0 0 0 6.1 6.1l1.4-1.9 4 1.3.4 2.6c0 1.2-1 2.2-2.2 2.1C10.4 19 5 13.6 4.5 5.7 4.4 4.5 5.4 3.5 6.6 3.5z"/></svg>Teléfono</span><span class="cl-val">637 383 762</span></a><button class="cl-copy" type="button" data-copiar="637 383 762" aria-label="Copiar el teléfono"><span class="cl-copy-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M15 9V6.5A2.5 2.5 0 0 0 12.5 4h-6A2.5 2.5 0 0 0 4 6.5v6A2.5 2.5 0 0 0 6.5 15H9"/></svg></span><span class="cl-copy-ok"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span></button></div>
+          <div class="contact-row"><span class="contact-line"><span class="cl-lbl"><svg class="cl-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Ubicación</span><span class="cl-val">Mislata, Valencia</span></span></div>
         </div>
       </div>
       <div class="contact-right">
@@ -1540,22 +1762,47 @@ html[data-theme="dark"] .code-term{background:linear-gradient(180deg,rgba(255,25
   <div class="f-bottom">
     <div class="f-copy">© 2026 · Full Stack Developer</div>
     <button class="lg-btn glass install-btn" id="install-btn" type="button" hidden>📲 Instalar app</button>
-    
   </div>
 </footer>
 
-<a id="serenagpt-btn" class="lg-btn lg-btn--pink" href="https://serenaesteve.com/serenagpt/" target="_blank" rel="noopener">
+<a id="serenagpt-btn" class="lg-btn lg-btn--pink" href="/serenagpt/" aria-controls="sgpt" aria-expanded="false">
   <svg width="22" height="22" viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
     <path d="M4 6C4 4.9 4.9 4 6 4H22C23.1 4 24 4.9 24 6V18C24 19.1 23.1 20 22 20H8L4 24V6Z" fill="white"/>
     <circle cx="9" cy="13" r="1.5" fill="#E8186D"/>
     <circle cx="14" cy="13" r="1.5" fill="#E8186D"/>
     <circle cx="19" cy="13" r="1.5" fill="#E8186D"/>
   </svg>
-  SerenaGPT
+  <span class="gpt-txt">SerenaGPT</span>
 </a>
 
+<aside id="sgpt" class="sgpt glass" role="dialog" aria-labelledby="sgpt-titulo" hidden>
+  <div class="sgpt-head">
+    <div>
+      <h2 id="sgpt-titulo">Serena<b>GPT</b></h2>
+      <p class="sgpt-sub">Pregúntale por mi trabajo. Es una IA que funciona en mi propio servidor.</p>
+    </div>
+    <button class="nav-btn glass sgpt-cerrar" type="button" aria-label="Cerrar SerenaGPT"><svg viewBox="0 0 24 24" aria-hidden="true" style="width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+  </div>
+  <div class="sgpt-msgs" id="sgpt-msgs" aria-live="polite">
+    <div class="sgpt-hola">
+      <div class="sgpt-m sgpt-m--ia"><p>¡Hola! Soy el asistente de Serena. Te cuento qué proyectos ha hecho, qué experiencia tiene y cómo contactar con ella.</p></div>
+      <div class="sgpt-sug">
+        <button type="button">¿Qué proyectos se pueden probar?</button>
+        <button type="button">¿Qué ha hecho con IA?</button>
+        <button type="button">¿Qué experiencia tiene?</button>
+        <button type="button">¿Cómo contacto con ella?</button>
+      </div>
+    </div>
+  </div>
+  <form class="sgpt-form" id="sgpt-form">
+    <textarea id="sgpt-q" rows="1" maxlength="500" placeholder="Escribe tu pregunta…" aria-label="Tu pregunta"></textarea>
+    <button class="sgpt-enviar" type="submit" aria-label="Enviar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+  </form>
+  <p class="sgpt-nota">Responde con lo que hay en este portafolio y no guarda tus preguntas.</p>
+</aside>
+
 <!-- ===== Idioma (ES/EN) ===== -->
-<script src="js/i18n.js?v=b23dbe89"></script>
+<script src="js/i18n.js?v=27158039"></script>
 
 <!-- ===== Motor del avatar (carpeta /avatar) ===== -->
 <script src="avatar/js/mini-gl.js?v=bfb05e18"></script>
@@ -1582,21 +1829,27 @@ var Projects = (function () {
   // Categoría → etiquetas que la activan
   var CATS = [
     { id: 'todos', label: 'Todos', tags: null },
+    { id: 'vivo', label: 'En vivo', live: true },
     { id: 'ia', label: 'IA', tags: ['IA', 'Ollama', 'RAG', 'NLP'] },
     { id: 'auto', label: 'Automatización', tags: ['Automatización', 'Flujos', 'Scraping', 'IMAP', 'WhatsApp'] },
     { id: 'python', label: 'Python', tags: ['Python', 'Flask'] },
     { id: 'web', label: 'Web', tags: ['HTML', 'CSS', 'HTML/CSS', 'JS', 'JavaScript', 'PHP', 'Tailwind', 'Pug', 'SEO'] },
-    { id: 'datos', label: 'Datos', tags: ['SQL', 'SQLite', 'Datos', 'JSON', 'Ficheros', 'PDF'] },
+    { id: 'datos', label: 'Datos', tags: ['SQL', 'SQLite', 'MySQL', 'SBD', 'Datos', 'JSON', 'XML', 'Ficheros', 'PDF'] },
     { id: 'juegos', label: 'Juegos y 3D', tags: ['Juego', '3D', 'Three.js'] }
   ];
   var list = document.querySelector('.proj-list');
   var pager = document.querySelector('.pagination');
   var filtersEl = document.getElementById('proj-filters');
   var countEl = document.querySelector('.proj-count');
+  var qEl = document.getElementById('proj-q');
   var rows = Array.prototype.slice.call(document.querySelectorAll('.proj-row'));
-  var current = 'todos', page = 1, visible = rows;
+  var current = 'todos', page = 1, visible = rows, words = [];
   var emptyEl = document.createElement('p');
   emptyEl.className = 'proj-empty';
+
+  function T(es) { return window.I18N ? I18N.t(es) : es; }
+  // Minúsculas y sin tildes, para que «pagina» encuentre «Página»
+  function norm(x) { return x.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, ''); }
 
   // Etiquetas originales (en español) de cada proyecto
   // En /en/ las etiquetas vienen traducidas: se pasan a español para comparar
@@ -1607,20 +1860,92 @@ var Projects = (function () {
       var x = t.textContent.trim();
       return I18N.lang === 'en' && REV[x] ? REV[x] : x;
     });
+    r._text = norm(r.textContent + ' ' + r._tags.join(' '));
+    // Lo que tiene web propia se puede probar; lo de GitHub es código
+    r._live = !/github\.com/.test(r.href);
+    var b = document.createElement('span');
+    b.className = r._live ? 'plive' : 'plive plive--code';
+    b.innerHTML = r._live ? '<i></i>' : '';
+    b.appendChild(document.createTextNode(T(r._live ? 'En vivo' : 'Código')));
+    var tags = r.querySelector('.proj-tags2');
+    if (tags) tags.insertBefore(b, tags.firstChild);
+    // «Preguntar»: abre SerenaGPT con este proyecto (no es un enlace: va dentro de la tarjeta)
+    var nombre = r.querySelector('.proj-name').textContent.trim();
+    var ask = document.createElement('span');
+    ask.className = 'pask';
+    ask.setAttribute('role', 'button');
+    ask.tabIndex = 0;
+    ask.setAttribute('aria-label', T('Preguntar a SerenaGPT por este proyecto'));
+    ask.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l1.8 5.6L19.5 9.5l-5.7 1.9L12 17l-1.8-5.6L4.5 9.5l5.7-1.9z"/></svg>';
+    ask.appendChild(document.createTextNode(T('Preguntar')));
+    function preguntarPor(e) {
+      e.preventDefault(); e.stopPropagation();
+      if (window.SerenaGPT) SerenaGPT.preguntar((I18N.lang === 'en' ? 'Tell me more about ' : 'Cuéntame más de ') + nombre);
+    }
+    ask.addEventListener('click', preguntarPor);
+    ask.addEventListener('keydown', function (e) { if (e.key === 'Enter' || e.key === ' ') preguntarPor(e); });
+    if (tags) tags.appendChild(ask);
+    // Captura de la web (assets/previews/<host-y-ruta>.webp), para la vista previa
+    if (r._live) r._preview = '/assets/previews/' + (r.hostname + r.pathname).toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '') + '.webp';
   });
-  // La traducción cambia el texto de las etiquetas: se guardan antes
+
+  // Vista previa al pasar el ratón por un proyecto en vivo (solo con ratón)
+  if (window.matchMedia('(hover: hover) and (pointer: fine)').matches) {
+    var pv = document.createElement('div');
+    pv.className = 'proj-preview';
+    pv.setAttribute('aria-hidden', 'true');
+    var pvImg = document.createElement('img');
+    pvImg.alt = '';
+    pv.appendChild(pvImg);
+    document.body.appendChild(pv);
+    var pvOn = null, mx = 0, my = 0, px = 0, py = 0, raf = 0;
+    var still = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    function place() {
+      var w = pv.offsetWidth, h = pv.offsetHeight;
+      var tx = mx + 28, ty = my - h / 2;
+      if (tx + w > innerWidth - 16) tx = mx - w - 28;
+      ty = Math.max(16, Math.min(innerHeight - h - 16, ty));
+      px = still ? tx : px + (tx - px) * .18;
+      py = still ? ty : py + (ty - py) * .18;
+      pv.style.left = px + 'px';
+      pv.style.top = py + 'px';
+      if (pvOn && (Math.abs(tx - px) > .5 || Math.abs(ty - py) > .5)) raf = requestAnimationFrame(place); else raf = 0;
+    }
+    pvImg.addEventListener('error', function () { pv.classList.remove('on'); });
+    rows.forEach(function (r) {
+      if (!r._preview) return;
+      r.addEventListener('mouseenter', function (e) {
+        pvOn = r; mx = e.clientX; my = e.clientY;
+        if (pvImg.getAttribute('src') !== r._preview) pvImg.src = r._preview;
+        if (!pv.classList.contains('on')) { px = mx + 28; py = my - pv.offsetHeight / 2; }
+        pv.classList.add('on');
+        if (!raf) raf = requestAnimationFrame(place);
+      });
+      r.addEventListener('mousemove', function (e) {
+        mx = e.clientX; my = e.clientY;
+        if (!raf) raf = requestAnimationFrame(place);
+      });
+      r.addEventListener('mouseleave', function () {
+        if (pvOn === r) { pvOn = null; pv.classList.remove('on'); }
+      });
+    });
+    addEventListener('scroll', function () { if (pvOn) { pvOn = null; pv.classList.remove('on'); } }, { passive: true });
+  }
+
   function matches(row, cat) {
+    if (cat.live) return row._live;
     if (!cat.tags) return true;
     return row._tags.some(function (t) { return cat.tags.indexOf(t) !== -1; });
   }
-
-  function T(es) { return window.I18N ? I18N.t(es) : es; }
+  function found(row) {
+    return words.every(function (w) { return row._text.indexOf(w) !== -1; });
+  }
 
   function renderFilters() {
     filtersEl.innerHTML = '';
     CATS.forEach(function (c) {
-      var n = rows.filter(function (r) { return matches(r, c); }).length;
-      if (!n) return;
+      if (!rows.some(function (r) { return matches(r, c); })) return;
+      var n = rows.filter(function (r) { return matches(r, c) && found(r); }).length;
       var b = document.createElement('button');
       b.type = 'button';
       b.className = 'proj-filter glass';
@@ -1635,7 +1960,7 @@ var Projects = (function () {
 
   function renderCount() {
     var en = window.I18N && I18N.lang === 'en';
-    var label = current === 'todos' ? (en ? 'projects in total' : 'proyectos en total') : (en ? 'projects' : 'proyectos');
+    var label = current === 'todos' && !words.length ? (en ? 'projects in total' : 'proyectos en total') : (en ? 'projects' : 'proyectos');
     countEl.innerHTML = '<span></span> ';
     countEl.firstChild.textContent = visible.length;
     countEl.appendChild(document.createTextNode(label));
@@ -1650,19 +1975,24 @@ var Projects = (function () {
     box.className = 'proj-page active';
     var shown = visible.slice((page - 1) * PER_PAGE, page * PER_PAGE);
     shown.forEach(function (r) { box.appendChild(r); });
+    if (!shown.length) {
+      var en = window.I18N && I18N.lang === 'en';
+      emptyEl.textContent = en ? 'No project matches “' + qEl.value.trim() + '”.' : 'Ningún proyecto coincide con «' + qEl.value.trim() + '».';
+      box.appendChild(emptyEl);
+    }
     list.appendChild(box);
     // Al cambiar de página o de filtro, las filas aparecen ya (sin esperar al scroll)
     if (scroll !== undefined) shown.forEach(function (r) { r.classList.add('in'); });
 
     pager.innerHTML = '';
     pager.hidden = pages < 2;
-    var en = window.I18N && I18N.lang === 'en';
+    var en2 = window.I18N && I18N.lang === 'en';
     for (var i = 1; i <= pages; i++) {
       var b = document.createElement('button');
       b.type = 'button';
       b.className = 'pg-btn glass' + (i === page ? ' active' : '');
       b.textContent = (i < 10 ? '0' : '') + i;
-      b.setAttribute('aria-label', (en ? 'Page ' : 'Página ') + i);
+      b.setAttribute('aria-label', (en2 ? 'Page ' : 'Página ') + i);
       if (i === page) b.setAttribute('aria-current', 'page');
       b.addEventListener('click', (function (n) { return function () { go(n); }; })(i));
       pager.appendChild(b);
@@ -1673,18 +2003,24 @@ var Projects = (function () {
 
   function go(n) { page = n; render(true); }
 
-  function filter(id) {
-    current = id;
-    var cat = CATS.filter(function (c) { return c.id === id; })[0];
-    visible = rows.filter(function (r) { return matches(r, cat); });
+  function apply() {
+    var cat = CATS.filter(function (c) { return c.id === current; })[0];
+    visible = rows.filter(function (r) { return matches(r, cat) && found(r); });
     page = 1;
     renderFilters();
     render(false);
   }
 
+  function filter(id) { current = id; apply(); }
+
+  qEl.addEventListener('input', function () {
+    words = norm(qEl.value).split(/\s+/).filter(Boolean);
+    apply();
+  });
+
   renderFilters();
   render();
-  return { refresh: function () { renderFilters(); render(false); } };
+  return { refresh: function () { renderFilters(); render(false); }, rows: function () { return rows; } };
 })();
 
 // Compatibilidad: botones antiguos con onclick="showPage(n)"
@@ -1950,7 +2286,7 @@ function showPage() {}
     }
   }
 
-  // --- Contadores: 0 → 72 y 0 → 14 al aparecer --------------------------
+  // --- Contadores: de 0 a su número al aparecer (los pone build.py) -----
   var nums = document.querySelectorAll('.hero-stats b');
   Array.prototype.forEach.call(nums, function (b) {
     var end = parseInt(b.textContent, 10);
@@ -1995,6 +2331,262 @@ function showPage() {}
     });
     b.addEventListener('pointerleave', function () { b.style.translate = ''; });
   });
+})();
+</script>
+<script>
+// Contacto: copiar el correo o el teléfono con un clic
+document.querySelectorAll('.cl-copy').forEach(function (b) {
+  var es = !(window.I18N && I18N.lang === 'en');
+  b.addEventListener('click', function () {
+    var hecho = function () {
+      b.setAttribute('data-aviso', es ? '¡Copiado!' : 'Copied!');
+      b.classList.add('ok');
+      clearTimeout(b._t);
+      b._t = setTimeout(function () { b.classList.remove('ok'); }, 1600);
+    };
+    if (navigator.clipboard && window.isSecureContext) navigator.clipboard.writeText(b.dataset.copiar).then(hecho, function () {});
+    else {
+      var t = document.createElement('textarea');
+      t.value = b.dataset.copiar; t.style.position = 'fixed'; t.style.opacity = '0';
+      document.body.appendChild(t); t.select();
+      try { document.execCommand('copy'); hecho(); } catch (e) {}
+      t.remove();
+    }
+  });
+});
+</script>
+<script>
+// ---------------------------------------------------------------------
+//  SerenaGPT: panel de chat. Pregunta a /serenagpt/chat.php, que busca
+//  los proyectos relacionados y responde con Qwen en el propio servidor.
+// ---------------------------------------------------------------------
+(function () {
+  var panel = document.getElementById('sgpt'), btn = document.getElementById('serenagpt-btn');
+  if (!panel || !btn || !window.fetch) return;
+  var msgs = document.getElementById('sgpt-msgs'), form = document.getElementById('sgpt-form'),
+      q = document.getElementById('sgpt-q'), enviar = form.querySelector('.sgpt-enviar');
+  var en = window.I18N && I18N.lang === 'en';
+  function T(es) { return window.I18N ? I18N.t(es) : es; }
+  var historial = [], ocupado = false, control = null, calentado = false;
+  // Enlace del formulario de contacto de sforms: cuando exista, sale como botón al hablar de contacto
+  var FORMULARIO = '';
+
+  // --- abrir y cerrar ---------------------------------------------------
+  function abrir() {
+    panel.hidden = false;
+    requestAnimationFrame(function () { panel.classList.add('abierto'); });
+    btn.classList.add('is-open');
+    btn.setAttribute('aria-expanded', 'true');
+    setTimeout(function () { q.focus({ preventScroll: true }); }, 80);
+    // Mientras se lee y se escribe, el servidor va cargando el modelo
+    if (!calentado) { calentado = true; fetch('/serenagpt/chat.php?precalentar=1').catch(function () {}); }
+  }
+  function cerrar() {
+    panel.classList.remove('abierto');
+    btn.classList.remove('is-open');
+    btn.setAttribute('aria-expanded', 'false');
+    setTimeout(function () { if (!panel.classList.contains('abierto')) panel.hidden = true; }, 350);
+    if (location.hash === '#serenagpt') history.replaceState(null, '', location.pathname + location.search);
+    btn.focus({ preventScroll: true });
+  }
+  btn.addEventListener('click', function (e) { e.preventDefault(); panel.classList.contains('abierto') ? cerrar() : abrir(); });
+  panel.querySelector('.sgpt-cerrar').addEventListener('click', cerrar);
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && panel.classList.contains('abierto')) cerrar(); });
+  if (location.hash === '#serenagpt') abrir();
+  // Para el botón «Preguntar» de cada proyecto
+  window.SerenaGPT = {
+    preguntar: function (texto) {
+      if (!panel.classList.contains('abierto')) abrir();
+      q.value = texto;
+      if (!ocupado) preguntar();
+    }
+  };
+  addEventListener('hashchange', function () { if (location.hash === '#serenagpt') abrir(); });
+
+  // --- escribir ---------------------------------------------------------
+  q.addEventListener('input', function () { q.style.height = 'auto'; q.style.height = Math.min(q.scrollHeight, 120) + 'px'; });
+  q.addEventListener('keydown', function (e) { if (e.key === 'Enter' && !e.shiftKey) { e.preventDefault(); form.requestSubmit ? form.requestSubmit() : preguntar(); } });
+  form.addEventListener('submit', function (e) { e.preventDefault(); preguntar(); });
+  panel.querySelectorAll('.sgpt-sug button').forEach(function (b) {
+    b.addEventListener('click', function () { q.value = b.textContent; preguntar(); });
+  });
+
+  function abajo() { msgs.scrollTop = msgs.scrollHeight; }
+  function burbuja(clase) {
+    var d = document.createElement('div');
+    d.className = 'sgpt-m ' + clase;
+    msgs.appendChild(d);
+    return d;
+  }
+
+  // Markdown mínimo: párrafos, listas, **negrita**, *cursiva* y `código`
+  function esc(t) { return t.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;'); }
+  function enLinea(t) {
+    return esc(t).replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>').replace(/(^|[^*])\*([^*\n]+)\*/g, '$1<em>$2</em>').replace(/`([^`]+)`/g, '<code>$1</code>');
+  }
+  function md(t) {
+    var html = '', lista = false;
+    t.split('\n').forEach(function (l) {
+      var m = l.match(/^\s*(?:[-*•]|\d+[.)])\s+(.*)/);
+      if (m) { if (!lista) { html += '<ul>'; lista = true; } html += '<li>' + enLinea(m[1]) + '</li>'; return; }
+      if (lista) { html += '</ul>'; lista = false; }
+      if (l.trim()) html += '<p>' + enLinea(l.trim()) + '</p>';
+    });
+    return html + (lista ? '</ul>' : '');
+  }
+
+  // Tarjetas de los proyectos que nombra la respuesta (con su vista previa si tiene web)
+  function plano(t) { return ' ' + t.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[^a-z0-9]+/g, ' ').trim() + ' '; }
+  var REV = {};
+  if (window.I18N) Object.keys(I18N.EN).forEach(function (k) { REV[I18N.EN[k]] = k; });
+  function tarjetas(respuesta, relacionados) {
+    if (!window.Projects || !Projects.rows) return;
+    var txt = plano(respuesta), vistos = [];
+    Projects.rows().forEach(function (r) {
+      var nombre = r.querySelector('.proj-name').textContent.trim();
+      var nombres = [nombre, REV[nombre] || nombre];
+      var pos = -1;
+      nombres.forEach(function (n) {
+        [n, n.split('·')[0]].forEach(function (x) {
+          var p = plano(x);
+          if (p.trim().length < 4) return;
+          var i = txt.indexOf(p);
+          // Si el modelo acorta un nombre largo («Carta Digital para Restaurantes»), vale con que falte una palabra
+          var pal = p.trim().split(' ').filter(function (w) { return w.length > 2; });
+          if (i === -1 && pal.length >= 4) {
+            var faltan = pal.filter(function (w) { return txt.indexOf(' ' + w + ' ') === -1; });
+            if (faltan.length <= 1) i = txt.indexOf(' ' + (pal[0] === faltan[0] ? pal[1] : pal[0]) + ' ');
+          }
+          if (i !== -1 && (pos === -1 || i < pos)) pos = i;
+        });
+      });
+      if (pos === -1 && relacionados.indexOf(REV[nombre] || nombre) !== -1) pos = 1e6 + relacionados.indexOf(REV[nombre] || nombre);
+      if (pos !== -1) vistos.push({ r: r, pos: pos, nombre: nombre });
+    });
+    vistos.sort(function (a, b) { return a.pos - b.pos; });
+    if (!vistos.length) return;
+    var caja = document.createElement('div');
+    caja.className = 'sgpt-cards';
+    vistos.slice(0, 4).forEach(function (v) {
+      var a = document.createElement('a');
+      a.className = 'sgpt-card';
+      a.href = v.r.href; a.target = '_blank'; a.rel = 'noopener';
+      var img;
+      if (v.r._preview) { img = document.createElement('img'); img.src = v.r._preview; img.alt = ''; img.loading = 'lazy'; }
+      else { img = document.createElement('span'); img.className = 'sgpt-ph'; img.textContent = '</>'; }
+      var cuerpo = document.createElement('span');
+      var b = document.createElement('b'); b.textContent = v.nombre;
+      var et = document.createElement('small');
+      et.innerHTML = v.r._live ? '<span class="plive"><i></i></span>' : '<span class="plive plive--code"></span>';
+      et.firstChild.appendChild(document.createTextNode(T(v.r._live ? 'En vivo' : 'Código')));
+      cuerpo.appendChild(b); cuerpo.appendChild(et);
+      a.appendChild(img); a.appendChild(cuerpo);
+      caja.appendChild(a);
+    });
+    msgs.appendChild(caja);
+  }
+
+  // Botones para escribir a Serena cuando se habla de contacto
+  function contacto() {
+    var caja = document.createElement('div');
+    caja.className = 'sgpt-contacto';
+    [['mailto:serenaestevee@gmail.com', 'Escribirle un correo'],
+     ['https://www.linkedin.com/in/serena-sania-esteve-00a1aa375/', 'LinkedIn'],
+     FORMULARIO ? [FORMULARIO, 'Formulario de contacto'] : ['#contacto', 'Ver sus datos de contacto']].forEach(function (d) {
+      var a = document.createElement('a');
+      a.href = d[0];
+      a.textContent = T(d[1]);
+      if (/^https?:/.test(d[0])) { a.target = '_blank'; a.rel = 'noopener'; }
+      if (d[0] === '#contacto') a.addEventListener('click', function () { cerrar(); });
+      caja.appendChild(a);
+    });
+    msgs.appendChild(caja);
+  }
+
+  // --- preguntar --------------------------------------------------------
+  function preguntar() {
+    var texto = q.value.trim();
+    if (!texto || ocupado) return;
+    var hola = panel.querySelector('.sgpt-hola .sgpt-sug');
+    if (hola) hola.remove();
+    q.value = ''; q.style.height = 'auto';
+    burbuja('sgpt-m--yo').textContent = texto;
+    var ia = burbuja('sgpt-m--ia');
+    ia.innerHTML = '<span class="sgpt-espera"><span class="sgpt-puntos"><i></i><i></i><i></i></span><span></span></span>';
+    var aviso = ia.querySelector('.sgpt-espera > span:last-child');
+    aviso.textContent = T('Pensando…');
+    var lento = setTimeout(function () { aviso.textContent = T('La primera respuesta tarda un poco: es una IA en un servidor pequeño.'); }, 7000);
+    abajo();
+    ocupado = true; enviar.disabled = true;
+    control = window.AbortController ? new AbortController() : null;
+    var respuesta = '', resto = '', pendiente = false, fallo = null, relacionados = [];
+
+    function pintar() {
+      pendiente = false;
+      ia.innerHTML = md(respuesta);
+      abajo();
+    }
+    function leer(o) {
+      if (o.t) {
+        if (!respuesta) clearTimeout(lento);
+        respuesta += o.t;
+        if (!pendiente) { pendiente = true; requestAnimationFrame(pintar); }
+      } else if (o.proyectos) {
+        relacionados = o.proyectos;
+      } else if (o.estado === 'cola') {
+        aviso.textContent = T('Hay alguien preguntando; voy enseguida…');
+      } else if (o.error) {
+        fallo = o.error;
+      }
+    }
+
+    fetch('/serenagpt/chat.php', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ pregunta: texto, historial: historial.slice(-4), lang: en ? 'en' : 'es' }),
+      signal: control ? control.signal : undefined
+    }).then(function (res) {
+      if (!res.ok || !res.body) throw new Error('HTTP ' + res.status);
+      var lector = res.body.getReader(), dec = new TextDecoder();
+      return (function paso() {
+        return lector.read().then(function (r) {
+          if (r.done) return;
+          resto += dec.decode(r.value, { stream: true });
+          var trozos = resto.split('\n\n');
+          resto = trozos.pop();
+          trozos.forEach(function (ev) {
+            ev.split('\n').forEach(function (l) {
+              if (l.indexOf('data: ') === 0) { try { leer(JSON.parse(l.slice(6))); } catch (e) {} }
+            });
+          });
+          return paso();
+        });
+      })();
+    }).catch(function (e) {
+      if (e && e.name === 'AbortError') return;
+      fallo = fallo || T('No he podido conectar. Prueba otra vez o escribe a Serena a serenaestevee@gmail.com.');
+    }).then(function () {
+      clearTimeout(lento);
+      if (fallo && !respuesta) {
+        ia.classList.add('sgpt-m--error');
+        ia.textContent = fallo;
+      } else if (respuesta) {
+        pintar();
+        historial.push({ role: 'user', content: texto }, { role: 'assistant', content: respuesta });
+        tarjetas(respuesta, relacionados);
+        if (/ (contact[a-z]*|contrat[a-z]*|correo|email|escribir[a-z]*|hablar|reach|hire|hiring|linkedin|telefono|phone|disponible|available) /.test(plano(texto)) ||
+            respuesta.indexOf('serenaestevee@gmail.com') !== -1) contacto();
+        // El avatar saluda al terminar de responder
+        if (window.serenaAvatar && serenaAvatar.animator) { try { serenaAvatar.animator.wave(2.6); } catch (e) {} }
+      } else {
+        ia.textContent = T('No he podido conectar. Prueba otra vez o escribe a Serena a serenaestevee@gmail.com.');
+        ia.classList.add('sgpt-m--error');
+      }
+      abajo();
+      ocupado = false; enviar.disabled = false; control = null;
+      if (panel.classList.contains('abierto') && matchMedia('(pointer: fine)').matches) q.focus({ preventScroll: true });
+    });
+  }
 })();
 </script>
 </body>

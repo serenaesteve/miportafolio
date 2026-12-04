@@ -10,55 +10,15 @@
    - Solo actúa sobre los archivos del portafolio: /serenagpt/ y el resto de
      carpetas del servidor no se tocan.
 
-   __VERSION__ y [
-  "/",
-  "/en/",
-  "/manifest.webmanifest",
-  "/avatar/assets/serena-color.webp",
-  "/avatar/assets/serena-depth.png",
-  "/avatar/assets/serena-saludo.webp",
-  "/avatar/assets/serena-saludo-depth.png",
-  "/assets/foto-serena.jpg",
-  "/assets/favicon-32.png",
-  "/assets/icon-192.png",
-  "/avatar/avatar.css?v=c316adc4",
-  "/js/i18n.js?v=b23dbe89",
-  "/avatar/js/mini-gl.js?v=bfb05e18",
-  "/avatar/js/device-profile.js?v=722cfdcc",
-  "/avatar/js/avatar-model.js?v=1f230a2f",
-  "/avatar/js/avatar-animator.js?v=16e75451",
-  "/avatar/js/avatar-input.js?v=8b7e0cf5",
-  "/avatar/js/avatar-behaviors.js?v=73a07fb9",
-  "/avatar/js/avatar-engine.js?v=9597de7d"
-] los rellena scripts/build.py en cada
+   __VERSION__ y __PRECACHE__ los rellena scripts/build.py en cada
    publicación; al cambiar la versión, la app descarga lo nuevo y borra
    la caché vieja.
    ========================================================================== */
 'use strict';
 
-var VERSION = '05df8be256';
+var VERSION = '__VERSION__';
 var CACHE = 'serena-' + VERSION;
-var PRECACHE = [
-  "/",
-  "/en/",
-  "/manifest.webmanifest",
-  "/avatar/assets/serena-color.webp",
-  "/avatar/assets/serena-depth.png",
-  "/avatar/assets/serena-saludo.webp",
-  "/avatar/assets/serena-saludo-depth.png",
-  "/assets/foto-serena.jpg",
-  "/assets/favicon-32.png",
-  "/assets/icon-192.png",
-  "/avatar/avatar.css?v=c316adc4",
-  "/js/i18n.js?v=b23dbe89",
-  "/avatar/js/mini-gl.js?v=bfb05e18",
-  "/avatar/js/device-profile.js?v=722cfdcc",
-  "/avatar/js/avatar-model.js?v=1f230a2f",
-  "/avatar/js/avatar-animator.js?v=16e75451",
-  "/avatar/js/avatar-input.js?v=8b7e0cf5",
-  "/avatar/js/avatar-behaviors.js?v=73a07fb9",
-  "/avatar/js/avatar-engine.js?v=9597de7d"
-];
+var PRECACHE = __PRECACHE__;
 
 var OURS = /^\/(?:$|index\.html$|en\/(?:index\.html)?$|avatar\/|assets\/|js\/|manifest\.webmanifest$)/;
 var FONTS = /^https:\/\/fonts\.(?:googleapis|gstatic)\.com\//;
